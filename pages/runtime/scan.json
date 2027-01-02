@@ -1,8 +1,8 @@
 {
   "repo": "runtime",
   "org": "dotnet",
-  "generated_at": "2027-01-01T23:03:40+00:00",
-  "issue_count": 381,
+  "generated_at": "2027-01-02T04:17:33+00:00",
+  "issue_count": 382,
   "issues": [
     {
       "number": 139690,
@@ -10,7 +10,7 @@
       "url": "https://github.com/dotnet/runtime/issues/139690",
       "state": "OPEN",
       "created_at": "2026-12-21T20:45:11Z",
-      "updated_at": "2027-01-01T22:41:31Z",
+      "updated_at": "2027-01-02T03:46:22Z",
       "author": "lewing",
       "assignees": [],
       "labels": [
@@ -26,7 +26,7 @@
       "last_human_comment_date": "2026-12-31T01:39:19Z",
       "last_human_comment_author": "EgorBo",
       "reactions_count": 0,
-      "hits_24h": 14,
+      "hits_24h": 6,
       "hits_7d": 130,
       "hits_30d": 276,
       "error_pattern": "{\n  \"ErrorMessage\": \"\",\n  \"ErrorPattern\": [\n    \"System\\\\.Net\\\\.Sockets\\\\.Tests\\\\.SendReceive_[A-Za-z]+\\\\.ReceiveAsync_CanceledDuringOperation_Throws\\\\(ipv6: (True|False)\\\\) \\\\[FAIL\\\\]\",\n    \"Assert\\\\.False\\\\(\\\\) Failure\",\n    \"at System\\\\.Net\\\\.Sockets\\\\.Tests\\\\.SendReceive_[A-Za-z]+\\\\.ReceiveAsync_CanceledDuringOperation_Throws\\\\(Boolean ipv6\\\\)\"\n  ],\n  \"BuildRetry\": false,\n  \"ExcludeConsoleLog\": false\n}",
@@ -34,14 +34,14 @@
       "has_blocking_label": true,
       "has_untriaged_label": true,
       "age_days": 11,
-      "last_human_activity_days": 1,
+      "last_human_activity_days": 2,
       "assignee_display": "",
-      "urgency_score": 8.25,
+      "urgency_score": 6.75,
       "urgency_breakdown": {
         "hits_24h": {
-          "value": 1.0,
+          "value": 0.75,
           "weight": 3.0,
-          "contribution": 3.0
+          "contribution": 2.25
         },
         "hits_7d": {
           "value": 1.0,
@@ -49,9 +49,9 @@
           "contribution": 2.0
         },
         "hit_trend": {
-          "value": 0.5,
+          "value": 0.0,
           "weight": 1.5,
-          "contribution": 0.75
+          "contribution": 0.0
         },
         "blocking_label": {
           "value": 1.0,
@@ -127,257 +127,12 @@
       }
     },
     {
-      "number": 139660,
-      "title": "Test failure: Wasm.Build.Tests.RebuildTests no-op publish reruns GeneratePublishWasmBootJson",
-      "url": "https://github.com/dotnet/runtime/issues/139660",
-      "state": "OPEN",
-      "created_at": "2026-12-21T00:07:32Z",
-      "updated_at": "2027-01-01T22:41:30Z",
-      "author": "lewing",
-      "assignees": [],
-      "labels": [
-        "blocking-clean-ci",
-        "untriaged",
-        "area-Build-mono",
-        "Known Build Error"
-      ],
-      "area_label": "area-Build-mono",
-      "comment_count": 1,
-      "human_comment_count": 1,
-      "last_human_comment_date": "2026-12-21T00:08:00Z",
-      "last_human_comment_author": "lewing",
-      "reactions_count": 0,
-      "hits_24h": 1,
-      "hits_7d": 10,
-      "hits_30d": 12,
-      "error_pattern": "{\n  \"ErrorMessage\": \"Target 'GeneratePublishWasmBootJson' was expected to be skipped but it ran.\",\n  \"ErrorPattern\": \"\",\n  \"BuildRetry\": false,\n  \"ExcludeConsoleLog\": false\n}",
-      "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=1737338",
-      "has_blocking_label": true,
-      "has_untriaged_label": true,
-      "age_days": 11,
-      "last_human_activity_days": 11,
-      "assignee_display": "",
-      "urgency_score": 5.75,
-      "urgency_breakdown": {
-        "hits_24h": {
-          "value": 0.5,
-          "weight": 3.0,
-          "contribution": 1.5
-        },
-        "hits_7d": {
-          "value": 0.5,
-          "weight": 2.0,
-          "contribution": 1.0
-        },
-        "hit_trend": {
-          "value": 0.5,
-          "weight": 1.5,
-          "contribution": 0.75
-        },
-        "blocking_label": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "age_vs_hits": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        },
-        "no_assignee": {
-          "value": 1.0,
-          "weight": 1.0,
-          "contribution": 1.0
-        }
-      },
-      "staleness_score": 0.5,
-      "staleness_breakdown": {
-        "hits_24h_zero": {
-          "value": 0.0,
-          "weight": 3.0,
-          "contribution": 0.0
-        },
-        "hits_7d_zero": {
-          "value": 0.0,
-          "weight": 2.5,
-          "contribution": 0.0
-        },
-        "days_since_update": {
-          "value": 0.0,
-          "weight": 2.0,
-          "contribution": 0.0
-        },
-        "issue_age": {
-          "value": 0.0,
-          "weight": 1.5,
-          "contribution": 0.0
-        },
-        "monthly_count_low": {
-          "value": 0.5,
-          "weight": 1.0,
-          "contribution": 0.5
-        }
-      },
-      "neglect_score": 4.12,
-      "neglect_breakdown": {
-        "hits_no_assignee": {
-          "value": 1.0,
-          "weight": 3.0,
-          "contribution": 3.0
-        },
-        "hits_no_human_comments": {
-          "value": 0.0,
-          "weight": 2.5,
-          "contribution": 0.0
-        },
-        "high_hits_untriaged": {
-          "value": 0.0,
-          "weight": 2.0,
-          "contribution": 0.0
-        },
-        "days_since_human_comment": {
-          "value": 0.75,
-          "weight": 1.5,
-          "contribution": 1.125
-        },
-        "no_area_label": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        }
-      }
-    },
-    {
-      "number": 139545,
-      "title": "[ci-scan] Test failure: RevocationResponder cannot bind trustd-allowed ports on macOS",
-      "url": "https://github.com/dotnet/runtime/issues/139545",
-      "state": "OPEN",
-      "created_at": "2026-12-18T08:10:10Z",
-      "updated_at": "2027-01-01T22:41:29Z",
-      "author": "rzikm",
-      "assignees": [
-        "lewing"
-      ],
-      "labels": [
-        "area-System.Security",
-        "test-bug",
-        "blocking-clean-ci",
-        "untriaged",
-        "Known Build Error"
-      ],
-      "area_label": "area-System.Security",
-      "comment_count": 5,
-      "human_comment_count": 4,
-      "last_human_comment_date": "2026-12-31T01:39:19Z",
-      "last_human_comment_author": "EgorBo",
-      "reactions_count": 0,
-      "hits_24h": 24,
-      "hits_7d": 159,
-      "hits_30d": 350,
-      "error_pattern": "{\n  \"ErrorMessage\": \"Failed to bind trustd-allowed ports (8080 or 80) for RevocationResponder\",\n  \"ErrorPattern\": \"\",\n  \"BuildRetry\": false,\n  \"ExcludeConsoleLog\": false\n}",
-      "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=1737544",
-      "has_blocking_label": true,
-      "has_untriaged_label": true,
-      "age_days": 14,
-      "last_human_activity_days": 1,
-      "assignee_display": "lewing",
-      "urgency_score": 7.62,
-      "urgency_breakdown": {
-        "hits_24h": {
-          "value": 1.0,
-          "weight": 3.0,
-          "contribution": 3.0
-        },
-        "hits_7d": {
-          "value": 1.0,
-          "weight": 2.0,
-          "contribution": 2.0
-        },
-        "hit_trend": {
-          "value": 0.75,
-          "weight": 1.5,
-          "contribution": 1.125
-        },
-        "blocking_label": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "age_vs_hits": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        },
-        "no_assignee": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        }
-      },
-      "staleness_score": 0.75,
-      "staleness_breakdown": {
-        "hits_24h_zero": {
-          "value": 0.0,
-          "weight": 3.0,
-          "contribution": 0.0
-        },
-        "hits_7d_zero": {
-          "value": 0.0,
-          "weight": 2.5,
-          "contribution": 0.0
-        },
-        "days_since_update": {
-          "value": 0.0,
-          "weight": 2.0,
-          "contribution": 0.0
-        },
-        "issue_age": {
-          "value": 0.5,
-          "weight": 1.5,
-          "contribution": 0.75
-        },
-        "monthly_count_low": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        }
-      },
-      "neglect_score": 2.0,
-      "neglect_breakdown": {
-        "hits_no_assignee": {
-          "value": 0.0,
-          "weight": 3.0,
-          "contribution": 0.0
-        },
-        "hits_no_human_comments": {
-          "value": 0.0,
-          "weight": 2.5,
-          "contribution": 0.0
-        },
-        "high_hits_untriaged": {
-          "value": 1.0,
-          "weight": 2.0,
-          "contribution": 2.0
-        },
-        "days_since_human_comment": {
-          "value": 0.0,
-          "weight": 1.5,
-          "contribution": 0.0
-        },
-        "no_area_label": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        }
-      }
-    },
-    {
       "number": 139297,
       "title": "[ci-scan] Test failure: StaticGvmClassResolution asserts that its module has not been activated",
       "url": "https://github.com/dotnet/runtime/issues/139297",
       "state": "OPEN",
       "created_at": "2026-12-15T01:22:31Z",
-      "updated_at": "2027-01-01T22:41:27Z",
+      "updated_at": "2027-01-02T03:46:19Z",
       "author": "github-actions",
       "assignees": [],
       "labels": [
@@ -395,12 +150,12 @@
       "reactions_count": 0,
       "hits_24h": 7,
       "hits_7d": 41,
-      "hits_30d": 83,
+      "hits_30d": 84,
       "error_pattern": "{\n  \"ErrorMessage\": \"Consistency check failed: File has not had execution verified\",\n  \"ErrorPattern\": \"\",\n  \"BuildRetry\": false,\n  \"ExcludeConsoleLog\": false\n}",
       "build_link": "https://dev.azure.com/dnceng-public/public/\\_build/results?buildId=1727377",
       "has_blocking_label": true,
       "has_untriaged_label": true,
-      "age_days": 17,
+      "age_days": 18,
       "last_human_activity_days": 11,
       "assignee_display": "",
       "urgency_score": 7.38,
@@ -494,12 +249,132 @@
       }
     },
     {
+      "number": 134003,
+      "title": "[release/8.0][9.0][10.0] Android arm32 device not found (armeabi-v7a) recurring",
+      "url": "https://github.com/dotnet/runtime/issues/134003",
+      "state": "OPEN",
+      "created_at": "2026-09-15T22:51:54Z",
+      "updated_at": "2027-01-02T03:46:06Z",
+      "author": "ViveliDuCh",
+      "assignees": [],
+      "labels": [
+        "area-Infrastructure",
+        "untriaged",
+        "Known Build Error"
+      ],
+      "area_label": "area-Infrastructure",
+      "comment_count": 7,
+      "human_comment_count": 6,
+      "last_human_comment_date": "2026-11-03T07:35:22Z",
+      "last_human_comment_author": "ViveliDuCh",
+      "reactions_count": 0,
+      "hits_24h": 1,
+      "hits_7d": 10,
+      "hits_30d": 37,
+      "error_pattern": "{\r\n  \"ErrorMessage\": \"\",\r\n  \"ErrorPattern\": [\n    \"Failed to find compatible device:\\\\s*armeabi-v7a\",\n    \"^XHarness exit code:\\\\s*81 \\\\(DEVICE_NOT_FOUND\\\\)\\\\s*$\"\n  ],\r\n  \"BuildRetry\": true,\r\n  \"ExcludeConsoleLog\": false\r\n}",
+      "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=1597620",
+      "has_blocking_label": false,
+      "has_untriaged_label": true,
+      "age_days": 108,
+      "last_human_activity_days": 59,
+      "assignee_display": "",
+      "urgency_score": 4.25,
+      "urgency_breakdown": {
+        "hits_24h": {
+          "value": 0.5,
+          "weight": 3.0,
+          "contribution": 1.5
+        },
+        "hits_7d": {
+          "value": 0.5,
+          "weight": 2.0,
+          "contribution": 1.0
+        },
+        "hit_trend": {
+          "value": 0.5,
+          "weight": 1.5,
+          "contribution": 0.75
+        },
+        "blocking_label": {
+          "value": 0.0,
+          "weight": 1.5,
+          "contribution": 0.0
+        },
+        "age_vs_hits": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        },
+        "no_assignee": {
+          "value": 1.0,
+          "weight": 1.0,
+          "contribution": 1.0
+        }
+      },
+      "staleness_score": 1.5,
+      "staleness_breakdown": {
+        "hits_24h_zero": {
+          "value": 0.0,
+          "weight": 3.0,
+          "contribution": 0.0
+        },
+        "hits_7d_zero": {
+          "value": 0.0,
+          "weight": 2.5,
+          "contribution": 0.0
+        },
+        "days_since_update": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
+        },
+        "issue_age": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "monthly_count_low": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        }
+      },
+      "neglect_score": 4.5,
+      "neglect_breakdown": {
+        "hits_no_assignee": {
+          "value": 1.0,
+          "weight": 3.0,
+          "contribution": 3.0
+        },
+        "hits_no_human_comments": {
+          "value": 0.0,
+          "weight": 2.5,
+          "contribution": 0.0
+        },
+        "high_hits_untriaged": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
+        },
+        "days_since_human_comment": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "no_area_label": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        }
+      }
+    },
+    {
       "number": 128758,
       "title": "Helix: System.IO.IOException: No space left on device",
       "url": "https://github.com/dotnet/runtime/issues/128758",
       "state": "OPEN",
       "created_at": "2026-05-29T11:41:03Z",
-      "updated_at": "2027-01-01T22:41:06Z",
+      "updated_at": "2027-01-02T03:46:00Z",
       "author": "pavelsavara",
       "assignees": [],
       "labels": [
@@ -513,15 +388,15 @@
       "last_human_comment_date": "2026-12-31T01:39:19Z",
       "last_human_comment_author": "EgorBo",
       "reactions_count": 0,
-      "hits_24h": 15,
-      "hits_7d": 124,
-      "hits_30d": 361,
+      "hits_24h": 12,
+      "hits_7d": 125,
+      "hits_30d": 362,
       "error_pattern": "{\n  \"ErrorMessage\": \"\",\n  \"ErrorPattern\": \"No space left on device|ld: write\\\\(\\\\) failed, errno=28\",\n  \"BuildRetry\": false,\n  \"ExcludeConsoleLog\": false\n}",
       "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=1440366",
       "has_blocking_label": true,
       "has_untriaged_label": false,
       "age_days": 217,
-      "last_human_activity_days": 1,
+      "last_human_activity_days": 2,
       "assignee_display": "",
       "urgency_score": 8.25,
       "urgency_breakdown": {
@@ -619,7 +494,7 @@
       "url": "https://github.com/dotnet/runtime/issues/128592",
       "state": "OPEN",
       "created_at": "2026-05-26T16:25:25Z",
-      "updated_at": "2027-01-01T22:41:05Z",
+      "updated_at": "2027-01-02T03:45:59Z",
       "author": "svick",
       "assignees": [],
       "labels": [
@@ -634,9 +509,9 @@
       "last_human_comment_date": "2026-07-17T11:21:45Z",
       "last_human_comment_author": "vitek-karas",
       "reactions_count": 0,
-      "hits_24h": 15,
-      "hits_7d": 74,
-      "hits_30d": 177,
+      "hits_24h": 13,
+      "hits_7d": 76,
+      "hits_30d": 179,
       "error_pattern": "{\n  \"ErrorMessage\": \"ERROR: The specified device was not found. (com.apple.dt.CoreDeviceError error 1000 (0x3E8))\",\n  \"BuildRetry\": true,\n  \"ExcludeConsoleLog\": false\n}",
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1431345",
       "has_blocking_label": true,
@@ -735,132 +610,12 @@
       }
     },
     {
-      "number": 127423,
-      "title": "Mono iOS test failures with \"The \"AppleAppBuilderTask\" task failed unexpectedly.\" in ProxyProjectForAOTOnHelix",
-      "url": "https://github.com/dotnet/runtime/issues/127423",
-      "state": "OPEN",
-      "created_at": "2026-04-25T12:23:23Z",
-      "updated_at": "2027-01-01T22:41:03Z",
-      "author": "jakobbotsch",
-      "assignees": [],
-      "labels": [
-        "blocking-clean-ci",
-        "area-Infrastructure-mono",
-        "Known Build Error"
-      ],
-      "area_label": "area-Infrastructure-mono",
-      "comment_count": 2,
-      "human_comment_count": 1,
-      "last_human_comment_date": "2026-11-25T09:22:59Z",
-      "last_human_comment_author": "krwq",
-      "reactions_count": 0,
-      "hits_24h": 6,
-      "hits_7d": 20,
-      "hits_30d": 84,
-      "error_pattern": "{\n  \"ErrorMessage\": \"The \\\"AppleAppBuilderTask\\\" task failed unexpectedly.\",\n  \"ErrorPattern\": \"\",\n  \"BuildRetry\": false,\n  \"ExcludeConsoleLog\": false\n}",
-      "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1396034",
-      "has_blocking_label": true,
-      "has_untriaged_label": false,
-      "age_days": 251,
-      "last_human_activity_days": 37,
-      "assignee_display": "",
-      "urgency_score": 7.25,
-      "urgency_breakdown": {
-        "hits_24h": {
-          "value": 0.75,
-          "weight": 3.0,
-          "contribution": 2.25
-        },
-        "hits_7d": {
-          "value": 0.5,
-          "weight": 2.0,
-          "contribution": 1.0
-        },
-        "hit_trend": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "blocking_label": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "age_vs_hits": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        },
-        "no_assignee": {
-          "value": 1.0,
-          "weight": 1.0,
-          "contribution": 1.0
-        }
-      },
-      "staleness_score": 1.5,
-      "staleness_breakdown": {
-        "hits_24h_zero": {
-          "value": 0.0,
-          "weight": 3.0,
-          "contribution": 0.0
-        },
-        "hits_7d_zero": {
-          "value": 0.0,
-          "weight": 2.5,
-          "contribution": 0.0
-        },
-        "days_since_update": {
-          "value": 0.0,
-          "weight": 2.0,
-          "contribution": 0.0
-        },
-        "issue_age": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "monthly_count_low": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        }
-      },
-      "neglect_score": 4.5,
-      "neglect_breakdown": {
-        "hits_no_assignee": {
-          "value": 1.0,
-          "weight": 3.0,
-          "contribution": 3.0
-        },
-        "hits_no_human_comments": {
-          "value": 0.0,
-          "weight": 2.5,
-          "contribution": 0.0
-        },
-        "high_hits_untriaged": {
-          "value": 0.0,
-          "weight": 2.0,
-          "contribution": 0.0
-        },
-        "days_since_human_comment": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "no_area_label": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        }
-      }
-    },
-    {
       "number": 123796,
       "title": "XHarness package install failure on iOS due to devicectl NSPOSIXErrorDomain error 49",
       "url": "https://github.com/dotnet/runtime/issues/123796",
       "state": "OPEN",
       "created_at": "2026-01-30T12:14:18Z",
-      "updated_at": "2027-01-01T22:41:00Z",
+      "updated_at": "2027-01-02T03:45:55Z",
       "author": "matouskozak",
       "assignees": [
         "matouskozak"
@@ -879,15 +634,15 @@
       "last_human_comment_date": "2026-12-31T01:39:19Z",
       "last_human_comment_author": "EgorBo",
       "reactions_count": 0,
-      "hits_24h": 37,
-      "hits_7d": 184,
-      "hits_30d": 471,
+      "hits_24h": 31,
+      "hits_7d": 188,
+      "hits_30d": 475,
       "error_pattern": "{\r\n  \"ErrorMessage\": \"Can\\u0027t assign requested address (NSPOSIXErrorDomain error 49 (0x31))\",\r\n  \"BuildRetry\": false,\r\n  \"ExcludeConsoleLog\": false\r\n}",
       "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=1271034",
       "has_blocking_label": false,
       "has_untriaged_label": false,
       "age_days": 336,
-      "last_human_activity_days": 1,
+      "last_human_activity_days": 2,
       "assignee_display": "matouskozak",
       "urgency_score": 6.12,
       "urgency_breakdown": {
@@ -985,7 +740,7 @@
       "url": "https://github.com/dotnet/runtime/issues/96798",
       "state": "OPEN",
       "created_at": "2024-01-10T18:50:53Z",
-      "updated_at": "2027-01-01T22:40:46Z",
+      "updated_at": "2027-01-02T03:45:44Z",
       "author": "carlossanlop",
       "assignees": [],
       "labels": [
@@ -1001,9 +756,9 @@
       "last_human_comment_date": "2026-10-21T04:56:08Z",
       "last_human_comment_author": "ViveliDuCh",
       "reactions_count": 0,
-      "hits_24h": 4,
-      "hits_7d": 16,
-      "hits_30d": 165,
+      "hits_24h": 3,
+      "hits_7d": 17,
+      "hits_30d": 161,
       "error_pattern": "{\r\n  \"ErrorMessage\": \"nodename nor servname provided, or not known\",\r\n  \"BuildRetry\": true,\r\n  \"ErrorPattern\": \"\",\r\n  \"ExcludeConsoleLog\": false\r\n}",
       "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=521880&view=logs&j=d69d97fe-d5be-517f-4ef6-fd1eef0215b1&t=78465c68-a15b-560b-2cb9-0481cc23db72&l=37",
       "has_blocking_label": false,
@@ -1011,7 +766,7 @@
       "age_days": 1087,
       "last_human_activity_days": 72,
       "assignee_display": "",
-      "urgency_score": 5.0,
+      "urgency_score": 4.62,
       "urgency_breakdown": {
         "hits_24h": {
           "value": 0.5,
@@ -1024,9 +779,9 @@
           "contribution": 1.0
         },
         "hit_trend": {
-          "value": 1.0,
+          "value": 0.75,
           "weight": 1.5,
-          "contribution": 1.5
+          "contribution": 1.125
         },
         "blocking_label": {
           "value": 0.0,
@@ -1102,12 +857,1463 @@
       }
     },
     {
+      "number": 139703,
+      "title": "[ci-scan] Hang: SOS.Tests.ClrStackTests.ClrStack_Registers during LLDB startup on Linux",
+      "url": "https://github.com/dotnet/runtime/issues/139703",
+      "state": "OPEN",
+      "created_at": "2026-12-22T01:11:22Z",
+      "updated_at": "2027-01-02T02:46:22Z",
+      "author": "github-actions",
+      "assignees": [],
+      "labels": [
+        "blocking-clean-ci",
+        "untriaged",
+        "Known Build Error",
+        "agentic-workflows"
+      ],
+      "area_label": null,
+      "comment_count": 0,
+      "human_comment_count": 0,
+      "last_human_comment_date": null,
+      "last_human_comment_author": null,
+      "reactions_count": 0,
+      "hits_24h": 2,
+      "hits_7d": 15,
+      "hits_30d": 26,
+      "error_pattern": "{\n  \"ErrorMessage\": \"System.InvalidOperationException : phase=lldb command timed out\",\n  \"ErrorPattern\": \"\",\n  \"BuildRetry\": false,\n  \"ExcludeConsoleLog\": false\n}",
+      "build_link": "https://dev.azure.com/dnceng-public/public/\\_build/results?buildId=1741060",
+      "has_blocking_label": true,
+      "has_untriaged_label": true,
+      "age_days": 11,
+      "last_human_activity_days": null,
+      "assignee_display": "",
+      "urgency_score": 5.75,
+      "urgency_breakdown": {
+        "hits_24h": {
+          "value": 0.5,
+          "weight": 3.0,
+          "contribution": 1.5
+        },
+        "hits_7d": {
+          "value": 0.5,
+          "weight": 2.0,
+          "contribution": 1.0
+        },
+        "hit_trend": {
+          "value": 0.5,
+          "weight": 1.5,
+          "contribution": 0.75
+        },
+        "blocking_label": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "age_vs_hits": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        },
+        "no_assignee": {
+          "value": 1.0,
+          "weight": 1.0,
+          "contribution": 1.0
+        }
+      },
+      "staleness_score": 0.0,
+      "staleness_breakdown": {
+        "hits_24h_zero": {
+          "value": 0.0,
+          "weight": 3.0,
+          "contribution": 0.0
+        },
+        "hits_7d_zero": {
+          "value": 0.0,
+          "weight": 2.5,
+          "contribution": 0.0
+        },
+        "days_since_update": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
+        },
+        "issue_age": {
+          "value": 0.0,
+          "weight": 1.5,
+          "contribution": 0.0
+        },
+        "monthly_count_low": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        }
+      },
+      "neglect_score": 8.0,
+      "neglect_breakdown": {
+        "hits_no_assignee": {
+          "value": 1.0,
+          "weight": 3.0,
+          "contribution": 3.0
+        },
+        "hits_no_human_comments": {
+          "value": 1.0,
+          "weight": 2.5,
+          "contribution": 2.5
+        },
+        "high_hits_untriaged": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
+        },
+        "days_since_human_comment": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "no_area_label": {
+          "value": 1.0,
+          "weight": 1.0,
+          "contribution": 1.0
+        }
+      }
+    },
+    {
+      "number": 139545,
+      "title": "[ci-scan] Test failure: RevocationResponder cannot bind trustd-allowed ports on macOS",
+      "url": "https://github.com/dotnet/runtime/issues/139545",
+      "state": "OPEN",
+      "created_at": "2026-12-18T08:10:10Z",
+      "updated_at": "2027-01-02T02:46:20Z",
+      "author": "rzikm",
+      "assignees": [
+        "lewing"
+      ],
+      "labels": [
+        "area-System.Security",
+        "test-bug",
+        "blocking-clean-ci",
+        "untriaged",
+        "Known Build Error"
+      ],
+      "area_label": "area-System.Security",
+      "comment_count": 5,
+      "human_comment_count": 4,
+      "last_human_comment_date": "2026-12-31T01:39:19Z",
+      "last_human_comment_author": "EgorBo",
+      "reactions_count": 0,
+      "hits_24h": 18,
+      "hits_7d": 160,
+      "hits_30d": 351,
+      "error_pattern": "{\n  \"ErrorMessage\": \"Failed to bind trustd-allowed ports (8080 or 80) for RevocationResponder\",\n  \"ErrorPattern\": \"\",\n  \"BuildRetry\": false,\n  \"ExcludeConsoleLog\": false\n}",
+      "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=1737544",
+      "has_blocking_label": true,
+      "has_untriaged_label": true,
+      "age_days": 14,
+      "last_human_activity_days": 2,
+      "assignee_display": "lewing",
+      "urgency_score": 7.25,
+      "urgency_breakdown": {
+        "hits_24h": {
+          "value": 1.0,
+          "weight": 3.0,
+          "contribution": 3.0
+        },
+        "hits_7d": {
+          "value": 1.0,
+          "weight": 2.0,
+          "contribution": 2.0
+        },
+        "hit_trend": {
+          "value": 0.5,
+          "weight": 1.5,
+          "contribution": 0.75
+        },
+        "blocking_label": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "age_vs_hits": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        },
+        "no_assignee": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        }
+      },
+      "staleness_score": 0.75,
+      "staleness_breakdown": {
+        "hits_24h_zero": {
+          "value": 0.0,
+          "weight": 3.0,
+          "contribution": 0.0
+        },
+        "hits_7d_zero": {
+          "value": 0.0,
+          "weight": 2.5,
+          "contribution": 0.0
+        },
+        "days_since_update": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
+        },
+        "issue_age": {
+          "value": 0.5,
+          "weight": 1.5,
+          "contribution": 0.75
+        },
+        "monthly_count_low": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        }
+      },
+      "neglect_score": 2.0,
+      "neglect_breakdown": {
+        "hits_no_assignee": {
+          "value": 0.0,
+          "weight": 3.0,
+          "contribution": 0.0
+        },
+        "hits_no_human_comments": {
+          "value": 0.0,
+          "weight": 2.5,
+          "contribution": 0.0
+        },
+        "high_hits_untriaged": {
+          "value": 1.0,
+          "weight": 2.0,
+          "contribution": 2.0
+        },
+        "days_since_human_comment": {
+          "value": 0.0,
+          "weight": 1.5,
+          "contribution": 0.0
+        },
+        "no_area_label": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        }
+      }
+    },
+    {
+      "number": 127423,
+      "title": "Mono iOS test failures with \"The \"AppleAppBuilderTask\" task failed unexpectedly.\" in ProxyProjectForAOTOnHelix",
+      "url": "https://github.com/dotnet/runtime/issues/127423",
+      "state": "OPEN",
+      "created_at": "2026-04-25T12:23:23Z",
+      "updated_at": "2027-01-02T02:45:57Z",
+      "author": "jakobbotsch",
+      "assignees": [],
+      "labels": [
+        "blocking-clean-ci",
+        "area-Infrastructure-mono",
+        "Known Build Error"
+      ],
+      "area_label": "area-Infrastructure-mono",
+      "comment_count": 2,
+      "human_comment_count": 1,
+      "last_human_comment_date": "2026-11-25T09:22:59Z",
+      "last_human_comment_author": "krwq",
+      "reactions_count": 0,
+      "hits_24h": 7,
+      "hits_7d": 21,
+      "hits_30d": 85,
+      "error_pattern": "{\n  \"ErrorMessage\": \"The \\\"AppleAppBuilderTask\\\" task failed unexpectedly.\",\n  \"ErrorPattern\": \"\",\n  \"BuildRetry\": false,\n  \"ExcludeConsoleLog\": false\n}",
+      "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1396034",
+      "has_blocking_label": true,
+      "has_untriaged_label": false,
+      "age_days": 251,
+      "last_human_activity_days": 37,
+      "assignee_display": "",
+      "urgency_score": 7.75,
+      "urgency_breakdown": {
+        "hits_24h": {
+          "value": 0.75,
+          "weight": 3.0,
+          "contribution": 2.25
+        },
+        "hits_7d": {
+          "value": 0.75,
+          "weight": 2.0,
+          "contribution": 1.5
+        },
+        "hit_trend": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "blocking_label": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "age_vs_hits": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        },
+        "no_assignee": {
+          "value": 1.0,
+          "weight": 1.0,
+          "contribution": 1.0
+        }
+      },
+      "staleness_score": 1.5,
+      "staleness_breakdown": {
+        "hits_24h_zero": {
+          "value": 0.0,
+          "weight": 3.0,
+          "contribution": 0.0
+        },
+        "hits_7d_zero": {
+          "value": 0.0,
+          "weight": 2.5,
+          "contribution": 0.0
+        },
+        "days_since_update": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
+        },
+        "issue_age": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "monthly_count_low": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        }
+      },
+      "neglect_score": 4.5,
+      "neglect_breakdown": {
+        "hits_no_assignee": {
+          "value": 1.0,
+          "weight": 3.0,
+          "contribution": 3.0
+        },
+        "hits_no_human_comments": {
+          "value": 0.0,
+          "weight": 2.5,
+          "contribution": 0.0
+        },
+        "high_hits_untriaged": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
+        },
+        "days_since_human_comment": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "no_area_label": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        }
+      }
+    },
+    {
+      "number": 140168,
+      "title": "[ci-scan] Test failure: SendReceiveMisc.SocketSendWouldBlock_ReturnsBytesSent sends the entire buffer on Android NativeAOT",
+      "url": "https://github.com/dotnet/runtime/issues/140168",
+      "state": "OPEN",
+      "created_at": "2027-01-02T01:01:14Z",
+      "updated_at": "2027-01-02T01:47:00Z",
+      "author": "github-actions",
+      "assignees": [],
+      "labels": [
+        "blocking-clean-ci",
+        "untriaged",
+        "Known Build Error",
+        "agentic-workflows"
+      ],
+      "area_label": null,
+      "comment_count": 0,
+      "human_comment_count": 0,
+      "last_human_comment_date": null,
+      "last_human_comment_author": null,
+      "reactions_count": 0,
+      "hits_24h": 0,
+      "hits_7d": 0,
+      "hits_30d": 0,
+      "error_pattern": "{\n  \"ErrorMessage\": [\n    \"System.Net.Sockets.Tests.SendReceiveMisc.SocketSendWouldBlock_ReturnsBytesSent [FAIL]\",\n    \"Assert.InRange() Failure: Value not in range\",\n    \"Range:  (1 - 4999999)\",\n    \"Actual: 5000000\"\n  ],\n  \"ErrorPattern\": \"\",\n  \"BuildRetry\": false,\n  \"ExcludeConsoleLog\": false\n}",
+      "build_link": "https://dev.azure.com/dnceng-public/public/\\_build/results?buildId=1752170",
+      "has_blocking_label": true,
+      "has_untriaged_label": true,
+      "age_days": 0,
+      "last_human_activity_days": null,
+      "assignee_display": "",
+      "urgency_score": 2.5,
+      "urgency_breakdown": {
+        "hits_24h": {
+          "value": 0.0,
+          "weight": 3.0,
+          "contribution": 0.0
+        },
+        "hits_7d": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
+        },
+        "hit_trend": {
+          "value": 0.0,
+          "weight": 1.5,
+          "contribution": 0.0
+        },
+        "blocking_label": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "age_vs_hits": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        },
+        "no_assignee": {
+          "value": 1.0,
+          "weight": 1.0,
+          "contribution": 1.0
+        }
+      },
+      "staleness_score": 6.5,
+      "staleness_breakdown": {
+        "hits_24h_zero": {
+          "value": 1.0,
+          "weight": 3.0,
+          "contribution": 3.0
+        },
+        "hits_7d_zero": {
+          "value": 1.0,
+          "weight": 2.5,
+          "contribution": 2.5
+        },
+        "days_since_update": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
+        },
+        "issue_age": {
+          "value": 0.0,
+          "weight": 1.5,
+          "contribution": 0.0
+        },
+        "monthly_count_low": {
+          "value": 1.0,
+          "weight": 1.0,
+          "contribution": 1.0
+        }
+      },
+      "neglect_score": 2.5,
+      "neglect_breakdown": {
+        "hits_no_assignee": {
+          "value": 0.0,
+          "weight": 3.0,
+          "contribution": 0.0
+        },
+        "hits_no_human_comments": {
+          "value": 0.0,
+          "weight": 2.5,
+          "contribution": 0.0
+        },
+        "high_hits_untriaged": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
+        },
+        "days_since_human_comment": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "no_area_label": {
+          "value": 1.0,
+          "weight": 1.0,
+          "contribution": 1.0
+        }
+      }
+    },
+    {
+      "number": 139978,
+      "title": "Test failure: System.Security.Cryptography.X509Certificates.Tests.RevocationTests.AiaTests.DisableAiaOptionWorks",
+      "url": "https://github.com/dotnet/runtime/issues/139978",
+      "state": "OPEN",
+      "created_at": "2026-12-29T01:41:17Z",
+      "updated_at": "2027-01-02T01:46:58Z",
+      "author": "VincentBu",
+      "assignees": [],
+      "labels": [
+        "area-System.Security",
+        "untriaged",
+        "blocking-clean-ci-optional",
+        "Known Build Error"
+      ],
+      "area_label": "area-System.Security",
+      "comment_count": 3,
+      "human_comment_count": 2,
+      "last_human_comment_date": "2026-12-29T22:15:00Z",
+      "last_human_comment_author": "lewing",
+      "reactions_count": 0,
+      "hits_24h": 11,
+      "hits_7d": 36,
+      "hits_30d": 36,
+      "error_pattern": "{\n  \"ErrorMessage\": [\"System.Security.Cryptography.X509Certificates.Tests.RevocationTests.AiaTests.DisableAiaOptionWorks [FAIL]\", \"System.AggregateException : One or more errors occurred.\"],\n  \"BuildRetry\": false,\n  \"ExcludeConsoleLog\": false\n}",
+      "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1748715",
+      "has_blocking_label": false,
+      "has_untriaged_label": true,
+      "age_days": 4,
+      "last_human_activity_days": 3,
+      "assignee_display": "",
+      "urgency_score": 7.5,
+      "urgency_breakdown": {
+        "hits_24h": {
+          "value": 1.0,
+          "weight": 3.0,
+          "contribution": 3.0
+        },
+        "hits_7d": {
+          "value": 0.75,
+          "weight": 2.0,
+          "contribution": 1.5
+        },
+        "hit_trend": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "blocking_label": {
+          "value": 0.0,
+          "weight": 1.5,
+          "contribution": 0.0
+        },
+        "age_vs_hits": {
+          "value": 0.5,
+          "weight": 1.0,
+          "contribution": 0.5
+        },
+        "no_assignee": {
+          "value": 1.0,
+          "weight": 1.0,
+          "contribution": 1.0
+        }
+      },
+      "staleness_score": 0.0,
+      "staleness_breakdown": {
+        "hits_24h_zero": {
+          "value": 0.0,
+          "weight": 3.0,
+          "contribution": 0.0
+        },
+        "hits_7d_zero": {
+          "value": 0.0,
+          "weight": 2.5,
+          "contribution": 0.0
+        },
+        "days_since_update": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
+        },
+        "issue_age": {
+          "value": 0.0,
+          "weight": 1.5,
+          "contribution": 0.0
+        },
+        "monthly_count_low": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        }
+      },
+      "neglect_score": 5.75,
+      "neglect_breakdown": {
+        "hits_no_assignee": {
+          "value": 1.0,
+          "weight": 3.0,
+          "contribution": 3.0
+        },
+        "hits_no_human_comments": {
+          "value": 0.0,
+          "weight": 2.5,
+          "contribution": 0.0
+        },
+        "high_hits_untriaged": {
+          "value": 1.0,
+          "weight": 2.0,
+          "contribution": 2.0
+        },
+        "days_since_human_comment": {
+          "value": 0.5,
+          "weight": 1.5,
+          "contribution": 0.75
+        },
+        "no_area_label": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        }
+      }
+    },
+    {
+      "number": 139977,
+      "title": "Test failure: System.Security.Cryptography.X509Certificates.Tests.RevocationTests.AiaTests.AiaAcceptsCertTypesAndIgnoresNonCertTypes",
+      "url": "https://github.com/dotnet/runtime/issues/139977",
+      "state": "OPEN",
+      "created_at": "2026-12-29T01:34:03Z",
+      "updated_at": "2027-01-02T01:46:57Z",
+      "author": "VincentBu",
+      "assignees": [],
+      "labels": [
+        "area-System.Security",
+        "untriaged",
+        "blocking-clean-ci-optional",
+        "Known Build Error"
+      ],
+      "area_label": "area-System.Security",
+      "comment_count": 3,
+      "human_comment_count": 2,
+      "last_human_comment_date": "2026-12-30T02:12:49Z",
+      "last_human_comment_author": "lewing",
+      "reactions_count": 0,
+      "hits_24h": 11,
+      "hits_7d": 38,
+      "hits_30d": 38,
+      "error_pattern": "{\n  \"ErrorMessage\": [\"System.Security.Cryptography.X509Certificates.Tests.RevocationTests.AiaTests.AiaAcceptsCertTypesAndIgnoresNonCertTypes(aiaResponseKind: Cert, mustIgnore: False) [FAIL]\", \"System.AggregateException : One or more errors occurred.\"],\n  \"BuildRetry\": false,\n  \"ExcludeConsoleLog\": false\n}",
+      "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1748715",
+      "has_blocking_label": false,
+      "has_untriaged_label": true,
+      "age_days": 4,
+      "last_human_activity_days": 3,
+      "assignee_display": "",
+      "urgency_score": 7.5,
+      "urgency_breakdown": {
+        "hits_24h": {
+          "value": 1.0,
+          "weight": 3.0,
+          "contribution": 3.0
+        },
+        "hits_7d": {
+          "value": 0.75,
+          "weight": 2.0,
+          "contribution": 1.5
+        },
+        "hit_trend": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "blocking_label": {
+          "value": 0.0,
+          "weight": 1.5,
+          "contribution": 0.0
+        },
+        "age_vs_hits": {
+          "value": 0.5,
+          "weight": 1.0,
+          "contribution": 0.5
+        },
+        "no_assignee": {
+          "value": 1.0,
+          "weight": 1.0,
+          "contribution": 1.0
+        }
+      },
+      "staleness_score": 0.0,
+      "staleness_breakdown": {
+        "hits_24h_zero": {
+          "value": 0.0,
+          "weight": 3.0,
+          "contribution": 0.0
+        },
+        "hits_7d_zero": {
+          "value": 0.0,
+          "weight": 2.5,
+          "contribution": 0.0
+        },
+        "days_since_update": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
+        },
+        "issue_age": {
+          "value": 0.0,
+          "weight": 1.5,
+          "contribution": 0.0
+        },
+        "monthly_count_low": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        }
+      },
+      "neglect_score": 5.75,
+      "neglect_breakdown": {
+        "hits_no_assignee": {
+          "value": 1.0,
+          "weight": 3.0,
+          "contribution": 3.0
+        },
+        "hits_no_human_comments": {
+          "value": 0.0,
+          "weight": 2.5,
+          "contribution": 0.0
+        },
+        "high_hits_untriaged": {
+          "value": 1.0,
+          "weight": 2.0,
+          "contribution": 2.0
+        },
+        "days_since_human_comment": {
+          "value": 0.5,
+          "weight": 1.5,
+          "contribution": 0.75
+        },
+        "no_area_label": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        }
+      }
+    },
+    {
+      "number": 138400,
+      "title": "Test failure: System.Net.Security.Tests.CertificateValidationRemoteServer.ConnectWithRevocation_WithCallback",
+      "url": "https://github.com/dotnet/runtime/issues/138400",
+      "state": "OPEN",
+      "created_at": "2026-11-27T08:28:41Z",
+      "updated_at": "2027-01-02T01:46:51Z",
+      "author": "build-insights",
+      "assignees": [],
+      "labels": [
+        "area-System.Net.Security",
+        "blocking-clean-ci",
+        "Known Build Error"
+      ],
+      "area_label": "area-System.Net.Security",
+      "comment_count": 2,
+      "human_comment_count": 1,
+      "last_human_comment_date": "2026-12-08T17:17:10Z",
+      "last_human_comment_author": "RutulPatel8",
+      "reactions_count": 0,
+      "hits_24h": 10,
+      "hits_7d": 54,
+      "hits_30d": 495,
+      "error_pattern": "{\n  \"ErrorMessage\": \"Assert.Contains() Failure: Item not found in collection\",\n  \"BuildRetry\": false,\n  \"ExcludeConsoleLog\": false\n}",
+      "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1701053",
+      "has_blocking_label": true,
+      "has_untriaged_label": false,
+      "age_days": 35,
+      "last_human_activity_days": 24,
+      "assignee_display": "",
+      "urgency_score": 7.88,
+      "urgency_breakdown": {
+        "hits_24h": {
+          "value": 0.75,
+          "weight": 3.0,
+          "contribution": 2.25
+        },
+        "hits_7d": {
+          "value": 1.0,
+          "weight": 2.0,
+          "contribution": 2.0
+        },
+        "hit_trend": {
+          "value": 0.75,
+          "weight": 1.5,
+          "contribution": 1.125
+        },
+        "blocking_label": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "age_vs_hits": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        },
+        "no_assignee": {
+          "value": 1.0,
+          "weight": 1.0,
+          "contribution": 1.0
+        }
+      },
+      "staleness_score": 1.12,
+      "staleness_breakdown": {
+        "hits_24h_zero": {
+          "value": 0.0,
+          "weight": 3.0,
+          "contribution": 0.0
+        },
+        "hits_7d_zero": {
+          "value": 0.0,
+          "weight": 2.5,
+          "contribution": 0.0
+        },
+        "days_since_update": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
+        },
+        "issue_age": {
+          "value": 0.75,
+          "weight": 1.5,
+          "contribution": 1.125
+        },
+        "monthly_count_low": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        }
+      },
+      "neglect_score": 4.5,
+      "neglect_breakdown": {
+        "hits_no_assignee": {
+          "value": 1.0,
+          "weight": 3.0,
+          "contribution": 3.0
+        },
+        "hits_no_human_comments": {
+          "value": 0.0,
+          "weight": 2.5,
+          "contribution": 0.0
+        },
+        "high_hits_untriaged": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
+        },
+        "days_since_human_comment": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "no_area_label": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        }
+      }
+    },
+    {
+      "number": 138301,
+      "title": "Test failure: NoCallback_RevokedCertificate_RevocationChecking_MatchesExpected",
+      "url": "https://github.com/dotnet/runtime/issues/138301",
+      "state": "OPEN",
+      "created_at": "2026-11-25T18:20:59Z",
+      "updated_at": "2027-01-02T01:46:49Z",
+      "author": "MihaZupan",
+      "assignees": [],
+      "labels": [
+        "area-System.Net.Security",
+        "blocking-clean-ci",
+        "Known Build Error"
+      ],
+      "area_label": "area-System.Net.Security",
+      "comment_count": 7,
+      "human_comment_count": 6,
+      "last_human_comment_date": "2026-12-30T02:12:49Z",
+      "last_human_comment_author": "lewing",
+      "reactions_count": 0,
+      "hits_24h": 11,
+      "hits_7d": 45,
+      "hits_30d": 275,
+      "error_pattern": "{\n  \"ErrorMessage\": [\"System.Net.Http.Functional.Tests.SocketsHttpHandler_HttpClientHandler_ServerCertificates_Test.NoCallback_RevokedCertificate_RevocationChecking_MatchesExpected(checkRevocation: True) [FAIL]\", \"Actual:   RevocationStatusUnknown\", \"Expected: Revoked\"],\n  \"ErrorPattern\": \"\",\n  \"BuildRetry\": false,\n  \"ExcludeConsoleLog\": false\n}",
+      "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1699336",
+      "has_blocking_label": true,
+      "has_untriaged_label": false,
+      "age_days": 37,
+      "last_human_activity_days": 3,
+      "assignee_display": "",
+      "urgency_score": 8.5,
+      "urgency_breakdown": {
+        "hits_24h": {
+          "value": 1.0,
+          "weight": 3.0,
+          "contribution": 3.0
+        },
+        "hits_7d": {
+          "value": 0.75,
+          "weight": 2.0,
+          "contribution": 1.5
+        },
+        "hit_trend": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "blocking_label": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "age_vs_hits": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        },
+        "no_assignee": {
+          "value": 1.0,
+          "weight": 1.0,
+          "contribution": 1.0
+        }
+      },
+      "staleness_score": 1.12,
+      "staleness_breakdown": {
+        "hits_24h_zero": {
+          "value": 0.0,
+          "weight": 3.0,
+          "contribution": 0.0
+        },
+        "hits_7d_zero": {
+          "value": 0.0,
+          "weight": 2.5,
+          "contribution": 0.0
+        },
+        "days_since_update": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
+        },
+        "issue_age": {
+          "value": 0.75,
+          "weight": 1.5,
+          "contribution": 1.125
+        },
+        "monthly_count_low": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        }
+      },
+      "neglect_score": 3.75,
+      "neglect_breakdown": {
+        "hits_no_assignee": {
+          "value": 1.0,
+          "weight": 3.0,
+          "contribution": 3.0
+        },
+        "hits_no_human_comments": {
+          "value": 0.0,
+          "weight": 2.5,
+          "contribution": 0.0
+        },
+        "high_hits_untriaged": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
+        },
+        "days_since_human_comment": {
+          "value": 0.5,
+          "weight": 1.5,
+          "contribution": 0.75
+        },
+        "no_area_label": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        }
+      }
+    },
+    {
+      "number": 135782,
+      "title": "[Test Failure] Http1ResponseStreamZeroByteReadTest.ZeroByteRead_BlocksUntilDataIsAvailable fails with Assert.False() on Android, Linux and macOS",
+      "url": "https://github.com/dotnet/runtime/issues/135782",
+      "state": "OPEN",
+      "created_at": "2026-10-14T17:57:37Z",
+      "updated_at": "2027-01-02T01:46:42Z",
+      "author": "ViveliDuCh",
+      "assignees": [],
+      "labels": [
+        "area-System.Net.Http",
+        "blocking-clean-ci",
+        "os-android",
+        "untriaged",
+        "Known Build Error"
+      ],
+      "area_label": "area-System.Net.Http",
+      "comment_count": 4,
+      "human_comment_count": 2,
+      "last_human_comment_date": "2026-10-14T19:37:20Z",
+      "last_human_comment_author": "tannergooding",
+      "reactions_count": 0,
+      "hits_24h": 1,
+      "hits_7d": 1,
+      "hits_30d": 10,
+      "error_pattern": "{\n  \"ErrorMessage\": \"\",\n  \"ErrorPattern\": \"\\\\[FAIL\\\\] System\\\\.Net\\\\.Http\\\\.Functional\\\\.Tests\\\\.Http1ResponseStreamZeroByteReadTest\\\\.ZeroByteRead_BlocksUntilDataIsAvailable\\\\(|System\\\\.Net\\\\.Http\\\\.Functional\\\\.Tests\\\\.Http1ResponseStreamZeroByteReadTest\\\\.ZeroByteRead_BlocksUntilDataIsAvailable\\\\([^)]*\\\\) \\\\[FAIL\\\\]\",\n  \"BuildRetry\": false,\n  \"ExcludeConsoleLog\": false\n}",
+      "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=1634730",
+      "has_blocking_label": true,
+      "has_untriaged_label": true,
+      "age_days": 79,
+      "last_human_activity_days": 79,
+      "assignee_display": "",
+      "urgency_score": 5.5,
+      "urgency_breakdown": {
+        "hits_24h": {
+          "value": 0.5,
+          "weight": 3.0,
+          "contribution": 1.5
+        },
+        "hits_7d": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
+        },
+        "hit_trend": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "blocking_label": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "age_vs_hits": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        },
+        "no_assignee": {
+          "value": 1.0,
+          "weight": 1.0,
+          "contribution": 1.0
+        }
+      },
+      "staleness_score": 2.0,
+      "staleness_breakdown": {
+        "hits_24h_zero": {
+          "value": 0.0,
+          "weight": 3.0,
+          "contribution": 0.0
+        },
+        "hits_7d_zero": {
+          "value": 0.0,
+          "weight": 2.5,
+          "contribution": 0.0
+        },
+        "days_since_update": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
+        },
+        "issue_age": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "monthly_count_low": {
+          "value": 0.5,
+          "weight": 1.0,
+          "contribution": 0.5
+        }
+      },
+      "neglect_score": 4.5,
+      "neglect_breakdown": {
+        "hits_no_assignee": {
+          "value": 1.0,
+          "weight": 3.0,
+          "contribution": 3.0
+        },
+        "hits_no_human_comments": {
+          "value": 0.0,
+          "weight": 2.5,
+          "contribution": 0.0
+        },
+        "high_hits_untriaged": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
+        },
+        "days_since_human_comment": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "no_area_label": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        }
+      }
+    },
+    {
+      "number": 113060,
+      "title": "[Mono][10.0] Runtime test \"test76531\" fails in the LLVM (and mini) Full AOT configuration on linux-x64",
+      "url": "https://github.com/dotnet/runtime/issues/113060",
+      "state": "OPEN",
+      "created_at": "2025-03-03T09:08:48Z",
+      "updated_at": "2027-01-02T01:46:22Z",
+      "author": "simonrozsival",
+      "assignees": [],
+      "labels": [
+        "os-linux",
+        "arch-x64",
+        "area-Codegen-AOT-mono",
+        "Known Build Error"
+      ],
+      "area_label": "area-Codegen-AOT-mono",
+      "comment_count": 8,
+      "human_comment_count": 7,
+      "last_human_comment_date": "2026-07-17T11:19:06Z",
+      "last_human_comment_author": "vitek-karas",
+      "reactions_count": 0,
+      "hits_24h": 0,
+      "hits_7d": 5,
+      "hits_30d": 47,
+      "error_pattern": "{\r\n  \"ErrorPattern\": \"Failed to load AOT module '[^']+\\\\/test76531.dll.so' \\\\('[^']+\\\\/test76531.dll'\\\\) in aot-only mode.\",\r\n  \"BuildRetry\": false,\r\n  \"ExcludeConsoleLog\": false\r\n}",
+      "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=966760",
+      "has_blocking_label": false,
+      "has_untriaged_label": false,
+      "age_days": 669,
+      "last_human_activity_days": 168,
+      "assignee_display": "",
+      "urgency_score": 1.0,
+      "urgency_breakdown": {
+        "hits_24h": {
+          "value": 0.0,
+          "weight": 3.0,
+          "contribution": 0.0
+        },
+        "hits_7d": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
+        },
+        "hit_trend": {
+          "value": 0.0,
+          "weight": 1.5,
+          "contribution": 0.0
+        },
+        "blocking_label": {
+          "value": 0.0,
+          "weight": 1.5,
+          "contribution": 0.0
+        },
+        "age_vs_hits": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        },
+        "no_assignee": {
+          "value": 1.0,
+          "weight": 1.0,
+          "contribution": 1.0
+        }
+      },
+      "staleness_score": 4.5,
+      "staleness_breakdown": {
+        "hits_24h_zero": {
+          "value": 1.0,
+          "weight": 3.0,
+          "contribution": 3.0
+        },
+        "hits_7d_zero": {
+          "value": 0.0,
+          "weight": 2.5,
+          "contribution": 0.0
+        },
+        "days_since_update": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
+        },
+        "issue_age": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "monthly_count_low": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        }
+      },
+      "neglect_score": 4.5,
+      "neglect_breakdown": {
+        "hits_no_assignee": {
+          "value": 1.0,
+          "weight": 3.0,
+          "contribution": 3.0
+        },
+        "hits_no_human_comments": {
+          "value": 0.0,
+          "weight": 2.5,
+          "contribution": 0.0
+        },
+        "high_hits_untriaged": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
+        },
+        "days_since_human_comment": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "no_area_label": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        }
+      }
+    },
+    {
+      "number": 112557,
+      "title": "[linux-x64] [mono-aot] [10.0] Test `Runtime_101731.TestConvertToInt64NativeSingle(3.4028235E+38)` returns exit code 22",
+      "url": "https://github.com/dotnet/runtime/issues/112557",
+      "state": "OPEN",
+      "created_at": "2025-02-14T08:45:34Z",
+      "updated_at": "2027-01-02T01:46:20Z",
+      "author": "kotlarmilos",
+      "assignees": [],
+      "labels": [
+        "os-linux",
+        "blocking-clean-ci",
+        "area-Infrastructure-mono",
+        "Known Build Error"
+      ],
+      "area_label": "area-Infrastructure-mono",
+      "comment_count": 8,
+      "human_comment_count": 7,
+      "last_human_comment_date": "2026-12-14T11:06:46Z",
+      "last_human_comment_author": "sdcb",
+      "reactions_count": 0,
+      "hits_24h": 0,
+      "hits_7d": 3,
+      "hits_30d": 40,
+      "error_pattern": "{\n  \"ErrorMessage\": [\"Runtime_101731.TestConvertToInt64NativeSingle\", \"App Exit Code: 22\"],\n  \"BuildRetry\": false,\n  \"ExcludeConsoleLog\": false\n}",
+      "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=951764&view=logs&j=d25dc2c0-518b-5583-f661-5ac905106679&t=71272a74-32ba-5286-2b9e-67c15e9af4ee",
+      "has_blocking_label": true,
+      "has_untriaged_label": false,
+      "age_days": 686,
+      "last_human_activity_days": 18,
+      "assignee_display": "",
+      "urgency_score": 2.5,
+      "urgency_breakdown": {
+        "hits_24h": {
+          "value": 0.0,
+          "weight": 3.0,
+          "contribution": 0.0
+        },
+        "hits_7d": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
+        },
+        "hit_trend": {
+          "value": 0.0,
+          "weight": 1.5,
+          "contribution": 0.0
+        },
+        "blocking_label": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "age_vs_hits": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        },
+        "no_assignee": {
+          "value": 1.0,
+          "weight": 1.0,
+          "contribution": 1.0
+        }
+      },
+      "staleness_score": 4.5,
+      "staleness_breakdown": {
+        "hits_24h_zero": {
+          "value": 1.0,
+          "weight": 3.0,
+          "contribution": 3.0
+        },
+        "hits_7d_zero": {
+          "value": 0.0,
+          "weight": 2.5,
+          "contribution": 0.0
+        },
+        "days_since_update": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
+        },
+        "issue_age": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "monthly_count_low": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        }
+      },
+      "neglect_score": 4.5,
+      "neglect_breakdown": {
+        "hits_no_assignee": {
+          "value": 1.0,
+          "weight": 3.0,
+          "contribution": 3.0
+        },
+        "hits_no_human_comments": {
+          "value": 0.0,
+          "weight": 2.5,
+          "contribution": 0.0
+        },
+        "high_hits_untriaged": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
+        },
+        "days_since_human_comment": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "no_area_label": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        }
+      }
+    },
+    {
+      "number": 112093,
+      "title": "[linux_x64_minifullaot/llvmfullaot, 10.0] class loader exception type assertion fails",
+      "url": "https://github.com/dotnet/runtime/issues/112093",
+      "state": "OPEN",
+      "created_at": "2025-02-03T12:24:17Z",
+      "updated_at": "2027-01-02T01:46:19Z",
+      "author": "jkurdek",
+      "assignees": [],
+      "labels": [
+        "area-Codegen-AOT-mono",
+        "Known Build Error"
+      ],
+      "area_label": "area-Codegen-AOT-mono",
+      "comment_count": 8,
+      "human_comment_count": 7,
+      "last_human_comment_date": "2026-07-17T11:17:34Z",
+      "last_human_comment_author": "vitek-karas",
+      "reactions_count": 0,
+      "hits_24h": 0,
+      "hits_7d": 3,
+      "hits_30d": 40,
+      "error_pattern": "{\n  \"ErrorMessage\": \"Failed test: Loader/classloader/explicitlayout/objrefandnonobjrefoverlap/case13/case13.cmd\",\n  \"BuildRetry\": false,\n  \"ExcludeConsoleLog\": false\n}",
+      "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=972237",
+      "has_blocking_label": false,
+      "has_untriaged_label": false,
+      "age_days": 697,
+      "last_human_activity_days": 168,
+      "assignee_display": "",
+      "urgency_score": 1.0,
+      "urgency_breakdown": {
+        "hits_24h": {
+          "value": 0.0,
+          "weight": 3.0,
+          "contribution": 0.0
+        },
+        "hits_7d": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
+        },
+        "hit_trend": {
+          "value": 0.0,
+          "weight": 1.5,
+          "contribution": 0.0
+        },
+        "blocking_label": {
+          "value": 0.0,
+          "weight": 1.5,
+          "contribution": 0.0
+        },
+        "age_vs_hits": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        },
+        "no_assignee": {
+          "value": 1.0,
+          "weight": 1.0,
+          "contribution": 1.0
+        }
+      },
+      "staleness_score": 4.5,
+      "staleness_breakdown": {
+        "hits_24h_zero": {
+          "value": 1.0,
+          "weight": 3.0,
+          "contribution": 3.0
+        },
+        "hits_7d_zero": {
+          "value": 0.0,
+          "weight": 2.5,
+          "contribution": 0.0
+        },
+        "days_since_update": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
+        },
+        "issue_age": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "monthly_count_low": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        }
+      },
+      "neglect_score": 4.5,
+      "neglect_breakdown": {
+        "hits_no_assignee": {
+          "value": 1.0,
+          "weight": 3.0,
+          "contribution": 3.0
+        },
+        "hits_no_human_comments": {
+          "value": 0.0,
+          "weight": 2.5,
+          "contribution": 0.0
+        },
+        "high_hits_untriaged": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
+        },
+        "days_since_human_comment": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "no_area_label": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        }
+      }
+    },
+    {
       "number": 140158,
       "title": "jit64/regress/ddb/113574 test timeout",
       "url": "https://github.com/dotnet/runtime/issues/140158",
       "state": "OPEN",
       "created_at": "2027-01-01T18:57:51Z",
-      "updated_at": "2027-01-01T21:41:44Z",
+      "updated_at": "2027-01-01T23:42:07Z",
       "author": "build-insights",
       "assignees": [],
       "labels": [
@@ -1223,62 +2429,62 @@
       }
     },
     {
-      "number": 139978,
-      "title": "Test failure: System.Security.Cryptography.X509Certificates.Tests.RevocationTests.AiaTests.DisableAiaOptionWorks",
-      "url": "https://github.com/dotnet/runtime/issues/139978",
+      "number": 139660,
+      "title": "Test failure: Wasm.Build.Tests.RebuildTests no-op publish reruns GeneratePublishWasmBootJson",
+      "url": "https://github.com/dotnet/runtime/issues/139660",
       "state": "OPEN",
-      "created_at": "2026-12-29T01:41:17Z",
-      "updated_at": "2027-01-01T21:41:42Z",
-      "author": "VincentBu",
+      "created_at": "2026-12-21T00:07:32Z",
+      "updated_at": "2027-01-01T23:42:02Z",
+      "author": "lewing",
       "assignees": [],
       "labels": [
-        "area-System.Security",
+        "blocking-clean-ci",
         "untriaged",
-        "blocking-clean-ci-optional",
+        "area-Build-mono",
         "Known Build Error"
       ],
-      "area_label": "area-System.Security",
-      "comment_count": 3,
-      "human_comment_count": 2,
-      "last_human_comment_date": "2026-12-29T22:15:00Z",
+      "area_label": "area-Build-mono",
+      "comment_count": 1,
+      "human_comment_count": 1,
+      "last_human_comment_date": "2026-12-21T00:08:00Z",
       "last_human_comment_author": "lewing",
       "reactions_count": 0,
-      "hits_24h": 11,
-      "hits_7d": 35,
-      "hits_30d": 35,
-      "error_pattern": "{\n  \"ErrorMessage\": [\"System.Security.Cryptography.X509Certificates.Tests.RevocationTests.AiaTests.DisableAiaOptionWorks [FAIL]\", \"System.AggregateException : One or more errors occurred.\"],\n  \"BuildRetry\": false,\n  \"ExcludeConsoleLog\": false\n}",
-      "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1748715",
-      "has_blocking_label": false,
+      "hits_24h": 0,
+      "hits_7d": 10,
+      "hits_30d": 12,
+      "error_pattern": "{\n  \"ErrorMessage\": \"Target 'GeneratePublishWasmBootJson' was expected to be skipped but it ran.\",\n  \"ErrorPattern\": \"\",\n  \"BuildRetry\": false,\n  \"ExcludeConsoleLog\": false\n}",
+      "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=1737338",
+      "has_blocking_label": true,
       "has_untriaged_label": true,
-      "age_days": 3,
-      "last_human_activity_days": 3,
+      "age_days": 12,
+      "last_human_activity_days": 12,
       "assignee_display": "",
-      "urgency_score": 7.5,
+      "urgency_score": 3.5,
       "urgency_breakdown": {
         "hits_24h": {
-          "value": 1.0,
+          "value": 0.0,
           "weight": 3.0,
-          "contribution": 3.0
+          "contribution": 0.0
         },
         "hits_7d": {
-          "value": 0.75,
+          "value": 0.5,
           "weight": 2.0,
-          "contribution": 1.5
+          "contribution": 1.0
         },
         "hit_trend": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "blocking_label": {
           "value": 0.0,
           "weight": 1.5,
           "contribution": 0.0
         },
+        "blocking_label": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
         "age_vs_hits": {
-          "value": 0.5,
+          "value": 0.0,
           "weight": 1.0,
-          "contribution": 0.5
+          "contribution": 0.0
         },
         "no_assignee": {
           "value": 1.0,
@@ -1286,12 +2492,12 @@
           "contribution": 1.0
         }
       },
-      "staleness_score": 0.0,
+      "staleness_score": 3.5,
       "staleness_breakdown": {
         "hits_24h_zero": {
-          "value": 0.0,
+          "value": 1.0,
           "weight": 3.0,
-          "contribution": 0.0
+          "contribution": 3.0
         },
         "hits_7d_zero": {
           "value": 0.0,
@@ -1309,12 +2515,12 @@
           "contribution": 0.0
         },
         "monthly_count_low": {
-          "value": 0.0,
+          "value": 0.5,
           "weight": 1.0,
-          "contribution": 0.0
+          "contribution": 0.5
         }
       },
-      "neglect_score": 5.75,
+      "neglect_score": 4.12,
       "neglect_breakdown": {
         "hits_no_assignee": {
           "value": 1.0,
@@ -1327,9 +2533,371 @@
           "contribution": 0.0
         },
         "high_hits_untriaged": {
-          "value": 1.0,
+          "value": 0.0,
           "weight": 2.0,
-          "contribution": 2.0
+          "contribution": 0.0
+        },
+        "days_since_human_comment": {
+          "value": 0.75,
+          "weight": 1.5,
+          "contribution": 1.125
+        },
+        "no_area_label": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        }
+      }
+    },
+    {
+      "number": 139246,
+      "title": "[Test failure] System.Numerics.Tensors.Tests.TensorTests.TensorValueReductionsPreserveScalarOrder",
+      "url": "https://github.com/dotnet/runtime/issues/139246",
+      "state": "OPEN",
+      "created_at": "2026-12-14T08:27:55Z",
+      "updated_at": "2027-01-01T23:41:58Z",
+      "author": "build-insights",
+      "assignees": [],
+      "labels": [
+        "area-System.Numerics.Tensors",
+        "blocking-clean-ci",
+        "Known Build Error"
+      ],
+      "area_label": "area-System.Numerics.Tensors",
+      "comment_count": 0,
+      "human_comment_count": 0,
+      "last_human_comment_date": null,
+      "last_human_comment_author": null,
+      "reactions_count": 0,
+      "hits_24h": 1,
+      "hits_7d": 9,
+      "hits_30d": 86,
+      "error_pattern": "{\n  \"ErrorMessage\": \"\",\n  \"ErrorPattern\": \"System\\\\.Numerics\\\\.Tensors\\\\.Tests\\\\.TensorTests\\\\.TensorValueReductionsPreserveScalarOrder\\\\(.*\\\\) \\\\[FAIL\\\\]\",\n  \"BuildRetry\": false,\n  \"ExcludeConsoleLog\": false\n}",
+      "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1722467",
+      "has_blocking_label": true,
+      "has_untriaged_label": false,
+      "age_days": 18,
+      "last_human_activity_days": null,
+      "assignee_display": "",
+      "urgency_score": 5.75,
+      "urgency_breakdown": {
+        "hits_24h": {
+          "value": 0.5,
+          "weight": 3.0,
+          "contribution": 1.5
+        },
+        "hits_7d": {
+          "value": 0.5,
+          "weight": 2.0,
+          "contribution": 1.0
+        },
+        "hit_trend": {
+          "value": 0.5,
+          "weight": 1.5,
+          "contribution": 0.75
+        },
+        "blocking_label": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "age_vs_hits": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        },
+        "no_assignee": {
+          "value": 1.0,
+          "weight": 1.0,
+          "contribution": 1.0
+        }
+      },
+      "staleness_score": 0.75,
+      "staleness_breakdown": {
+        "hits_24h_zero": {
+          "value": 0.0,
+          "weight": 3.0,
+          "contribution": 0.0
+        },
+        "hits_7d_zero": {
+          "value": 0.0,
+          "weight": 2.5,
+          "contribution": 0.0
+        },
+        "days_since_update": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
+        },
+        "issue_age": {
+          "value": 0.5,
+          "weight": 1.5,
+          "contribution": 0.75
+        },
+        "monthly_count_low": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        }
+      },
+      "neglect_score": 7.0,
+      "neglect_breakdown": {
+        "hits_no_assignee": {
+          "value": 1.0,
+          "weight": 3.0,
+          "contribution": 3.0
+        },
+        "hits_no_human_comments": {
+          "value": 1.0,
+          "weight": 2.5,
+          "contribution": 2.5
+        },
+        "high_hits_untriaged": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
+        },
+        "days_since_human_comment": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "no_area_label": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        }
+      }
+    },
+    {
+      "number": 134884,
+      "title": "Test failure: ServerDisconnectDuringSetup_PropagatesMeaningfulException",
+      "url": "https://github.com/dotnet/runtime/issues/134884",
+      "state": "OPEN",
+      "created_at": "2026-09-29T21:46:26Z",
+      "updated_at": "2027-01-01T23:41:45Z",
+      "author": "vcsjones",
+      "assignees": [
+        "iremyux"
+      ],
+      "labels": [
+        "area-System.Net.Http",
+        "blocking-clean-ci",
+        "Known Build Error"
+      ],
+      "area_label": "area-System.Net.Http",
+      "comment_count": 2,
+      "human_comment_count": 1,
+      "last_human_comment_date": "2026-10-15T01:31:11Z",
+      "last_human_comment_author": "VincentBu",
+      "reactions_count": 0,
+      "hits_24h": 0,
+      "hits_7d": 1,
+      "hits_30d": 19,
+      "error_pattern": "{\n  \"ErrorMessage\": [\"ServerDisconnectDuringSetup_PropagatesMeaningfulException\", \"Assert.Equal() Failure: Values differ\", \"Expected: InvalidResponse\", \"Actual:   Unknown\"],\n  \"ErrorPattern\": \"\",\n  \"BuildRetry\": false,\n  \"ExcludeConsoleLog\": false\n}",
+      "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1616429",
+      "has_blocking_label": true,
+      "has_untriaged_label": false,
+      "age_days": 94,
+      "last_human_activity_days": 79,
+      "assignee_display": "iremyux",
+      "urgency_score": 1.5,
+      "urgency_breakdown": {
+        "hits_24h": {
+          "value": 0.0,
+          "weight": 3.0,
+          "contribution": 0.0
+        },
+        "hits_7d": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
+        },
+        "hit_trend": {
+          "value": 0.0,
+          "weight": 1.5,
+          "contribution": 0.0
+        },
+        "blocking_label": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "age_vs_hits": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        },
+        "no_assignee": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        }
+      },
+      "staleness_score": 5.0,
+      "staleness_breakdown": {
+        "hits_24h_zero": {
+          "value": 1.0,
+          "weight": 3.0,
+          "contribution": 3.0
+        },
+        "hits_7d_zero": {
+          "value": 0.0,
+          "weight": 2.5,
+          "contribution": 0.0
+        },
+        "days_since_update": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
+        },
+        "issue_age": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "monthly_count_low": {
+          "value": 0.5,
+          "weight": 1.0,
+          "contribution": 0.5
+        }
+      },
+      "neglect_score": 1.5,
+      "neglect_breakdown": {
+        "hits_no_assignee": {
+          "value": 0.0,
+          "weight": 3.0,
+          "contribution": 0.0
+        },
+        "hits_no_human_comments": {
+          "value": 0.0,
+          "weight": 2.5,
+          "contribution": 0.0
+        },
+        "high_hits_untriaged": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
+        },
+        "days_since_human_comment": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "no_area_label": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        }
+      }
+    },
+    {
+      "number": 107364,
+      "title": "Test assert failure in X509Certificates.Tests.RevocationTests.AiaTests.AiaAcceptsCertTypesAndIgnoresNonCertTypes",
+      "url": "https://github.com/dotnet/runtime/issues/107364",
+      "state": "OPEN",
+      "created_at": "2024-09-04T17:20:19Z",
+      "updated_at": "2027-01-01T23:41:26Z",
+      "author": "carlossanlop",
+      "assignees": [],
+      "labels": [
+        "area-System.Security",
+        "os-macos",
+        "Known Build Error"
+      ],
+      "area_label": "area-System.Security",
+      "comment_count": 32,
+      "human_comment_count": 23,
+      "last_human_comment_date": "2026-12-29T05:28:45Z",
+      "last_human_comment_author": "kartheekp-ms",
+      "reactions_count": 0,
+      "hits_24h": 6,
+      "hits_7d": 19,
+      "hits_30d": 368,
+      "error_pattern": "{\r\n  \"ErrorMessage\": [\r\n    \"Assert.NotEqual() Failure: Values are equal\",\r\n    \"at System.Security.Cryptography.X509Certificates.Tests.RevocationTests.AiaTests.AiaAcceptsCertTypesAndIgnoresNonCertTypes(AiaResponseKind aiaResponseKind, Boolean mustIgnore)\"\r\n  ],\r\n  \"ErrorPattern\": \"\",\r\n  \"BuildRetry\": false,\r\n  \"ExcludeConsoleLog\": false\r\n}",
+      "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=789147",
+      "has_blocking_label": false,
+      "has_untriaged_label": false,
+      "age_days": 849,
+      "last_human_activity_days": 3,
+      "assignee_display": "",
+      "urgency_score": 5.75,
+      "urgency_breakdown": {
+        "hits_24h": {
+          "value": 0.75,
+          "weight": 3.0,
+          "contribution": 2.25
+        },
+        "hits_7d": {
+          "value": 0.5,
+          "weight": 2.0,
+          "contribution": 1.0
+        },
+        "hit_trend": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "blocking_label": {
+          "value": 0.0,
+          "weight": 1.5,
+          "contribution": 0.0
+        },
+        "age_vs_hits": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        },
+        "no_assignee": {
+          "value": 1.0,
+          "weight": 1.0,
+          "contribution": 1.0
+        }
+      },
+      "staleness_score": 1.5,
+      "staleness_breakdown": {
+        "hits_24h_zero": {
+          "value": 0.0,
+          "weight": 3.0,
+          "contribution": 0.0
+        },
+        "hits_7d_zero": {
+          "value": 0.0,
+          "weight": 2.5,
+          "contribution": 0.0
+        },
+        "days_since_update": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
+        },
+        "issue_age": {
+          "value": 1.0,
+          "weight": 1.5,
+          "contribution": 1.5
+        },
+        "monthly_count_low": {
+          "value": 0.0,
+          "weight": 1.0,
+          "contribution": 0.0
+        }
+      },
+      "neglect_score": 3.75,
+      "neglect_breakdown": {
+        "hits_no_assignee": {
+          "value": 1.0,
+          "weight": 3.0,
+          "contribution": 3.0
+        },
+        "hits_no_human_comments": {
+          "value": 0.0,
+          "weight": 2.5,
+          "contribution": 0.0
+        },
+        "high_hits_untriaged": {
+          "value": 0.0,
+          "weight": 2.0,
+          "contribution": 0.0
         },
         "days_since_human_comment": {
           "value": 0.5,
@@ -1344,42 +2912,44 @@
       }
     },
     {
-      "number": 139977,
-      "title": "Test failure: System.Security.Cryptography.X509Certificates.Tests.RevocationTests.AiaTests.AiaAcceptsCertTypesAndIgnoresNonCertTypes",
-      "url": "https://github.com/dotnet/runtime/issues/139977",
+      "number": 102236,
+      "title": "Test failure: System.Security.Cryptography.X509Certificates.Tests.RevocationTests.AiaTests.DisableAiaOptionWorks",
+      "url": "https://github.com/dotnet/runtime/issues/102236",
       "state": "OPEN",
-      "created_at": "2026-12-29T01:34:03Z",
-      "updated_at": "2027-01-01T21:41:42Z",
-      "author": "VincentBu",
+      "created_at": "2024-05-15T01:55:45Z",
+      "updated_at": "2027-01-01T23:41:23Z",
+      "author": "v-wenyuxu",
       "assignees": [],
       "labels": [
+        "arch-arm32",
         "area-System.Security",
-        "untriaged",
-        "blocking-clean-ci-optional",
+        "os-linux",
+        "JitStress",
+        "blocking-clean-ci",
         "Known Build Error"
       ],
       "area_label": "area-System.Security",
-      "comment_count": 3,
-      "human_comment_count": 2,
-      "last_human_comment_date": "2026-12-30T02:12:49Z",
-      "last_human_comment_author": "lewing",
+      "comment_count": 17,
+      "human_comment_count": 15,
+      "last_human_comment_date": "2026-12-29T05:28:45Z",
+      "last_human_comment_author": "kartheekp-ms",
       "reactions_count": 0,
-      "hits_24h": 11,
-      "hits_7d": 37,
-      "hits_30d": 37,
-      "error_pattern": "{\n  \"ErrorMessage\": [\"System.Security.Cryptography.X509Certificates.Tests.RevocationTests.AiaTests.AiaAcceptsCertTypesAndIgnoresNonCertTypes(aiaResponseKind: Cert, mustIgnore: False) [FAIL]\", \"System.AggregateException : One or more errors occurred.\"],\n  \"BuildRetry\": false,\n  \"ExcludeConsoleLog\": false\n}",
-      "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1748715",
-      "has_blocking_label": false,
-      "has_untriaged_label": true,
-      "age_days": 3,
-      "last_human_activity_days": 2,
+      "hits_24h": 7,
+      "hits_7d": 26,
+      "hits_30d": 392,
+      "error_pattern": "{\r\n  \"ErrorMessage\": [\r\n    \"Chain build with\",\r\n    \"at System.Security.Cryptography.X509Certificates.Tests.RevocationTests.AiaTests.DisableAiaOptionWorks()\",\r\n    \"(Xunit.Sdk.TrueException)\"\r\n  ],\r\n  \"ErrorPattern\": \"\",\r\n  \"BuildRetry\": false,\r\n  \"ExcludeConsoleLog\": false\r\n}",
+      "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=712715",
+      "has_blocking_label": true,
+      "has_untriaged_label": false,
+      "age_days": 962,
+      "last_human_activity_days": 3,
       "assignee_display": "",
-      "urgency_score": 7.5,
+      "urgency_score": 7.75,
       "urgency_breakdown": {
         "hits_24h": {
-          "value": 1.0,
+          "value": 0.75,
           "weight": 3.0,
-          "contribution": 3.0
+          "contribution": 2.25
         },
         "hits_7d": {
           "value": 0.75,
@@ -1392,14 +2962,14 @@
           "contribution": 1.5
         },
         "blocking_label": {
-          "value": 0.0,
+          "value": 1.0,
           "weight": 1.5,
-          "contribution": 0.0
+          "contribution": 1.5
         },
         "age_vs_hits": {
-          "value": 0.5,
+          "value": 0.0,
           "weight": 1.0,
-          "contribution": 0.5
+          "contribution": 0.0
         },
         "no_assignee": {
           "value": 1.0,
@@ -1407,7 +2977,7 @@
           "contribution": 1.0
         }
       },
-      "staleness_score": 0.0,
+      "staleness_score": 1.5,
       "staleness_breakdown": {
         "hits_24h_zero": {
           "value": 0.0,
@@ -1425,9 +2995,9 @@
           "contribution": 0.0
         },
         "issue_age": {
-          "value": 0.0,
+          "value": 1.0,
           "weight": 1.5,
-          "contribution": 0.0
+          "contribution": 1.5
         },
         "monthly_count_low": {
           "value": 0.0,
@@ -1435,7 +3005,7 @@
           "contribution": 0.0
         }
       },
-      "neglect_score": 5.0,
+      "neglect_score": 3.75,
       "neglect_breakdown": {
         "hits_no_assignee": {
           "value": 1.0,
@@ -1448,14 +3018,14 @@
           "contribution": 0.0
         },
         "high_hits_untriaged": {
-          "value": 1.0,
+          "value": 0.0,
           "weight": 2.0,
-          "contribution": 2.0
+          "contribution": 0.0
         },
         "days_since_human_comment": {
-          "value": 0.0,
+          "value": 0.5,
           "weight": 1.5,
-          "contribution": 0.0
+          "contribution": 0.75
         },
         "no_area_label": {
           "value": 0.0,
@@ -1588,246 +3158,6 @@
       }
     },
     {
-      "number": 139246,
-      "title": "[Test failure] System.Numerics.Tensors.Tests.TensorTests.TensorValueReductionsPreserveScalarOrder",
-      "url": "https://github.com/dotnet/runtime/issues/139246",
-      "state": "OPEN",
-      "created_at": "2026-12-14T08:27:55Z",
-      "updated_at": "2027-01-01T21:41:35Z",
-      "author": "build-insights",
-      "assignees": [],
-      "labels": [
-        "area-System.Numerics.Tensors",
-        "blocking-clean-ci",
-        "Known Build Error"
-      ],
-      "area_label": "area-System.Numerics.Tensors",
-      "comment_count": 0,
-      "human_comment_count": 0,
-      "last_human_comment_date": null,
-      "last_human_comment_author": null,
-      "reactions_count": 0,
-      "hits_24h": 0,
-      "hits_7d": 8,
-      "hits_30d": 85,
-      "error_pattern": "{\n  \"ErrorMessage\": \"\",\n  \"ErrorPattern\": \"System\\\\.Numerics\\\\.Tensors\\\\.Tests\\\\.TensorTests\\\\.TensorValueReductionsPreserveScalarOrder\\\\(.*\\\\) \\\\[FAIL\\\\]\",\n  \"BuildRetry\": false,\n  \"ExcludeConsoleLog\": false\n}",
-      "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1722467",
-      "has_blocking_label": true,
-      "has_untriaged_label": false,
-      "age_days": 18,
-      "last_human_activity_days": null,
-      "assignee_display": "",
-      "urgency_score": 3.5,
-      "urgency_breakdown": {
-        "hits_24h": {
-          "value": 0.0,
-          "weight": 3.0,
-          "contribution": 0.0
-        },
-        "hits_7d": {
-          "value": 0.5,
-          "weight": 2.0,
-          "contribution": 1.0
-        },
-        "hit_trend": {
-          "value": 0.0,
-          "weight": 1.5,
-          "contribution": 0.0
-        },
-        "blocking_label": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "age_vs_hits": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        },
-        "no_assignee": {
-          "value": 1.0,
-          "weight": 1.0,
-          "contribution": 1.0
-        }
-      },
-      "staleness_score": 3.75,
-      "staleness_breakdown": {
-        "hits_24h_zero": {
-          "value": 1.0,
-          "weight": 3.0,
-          "contribution": 3.0
-        },
-        "hits_7d_zero": {
-          "value": 0.0,
-          "weight": 2.5,
-          "contribution": 0.0
-        },
-        "days_since_update": {
-          "value": 0.0,
-          "weight": 2.0,
-          "contribution": 0.0
-        },
-        "issue_age": {
-          "value": 0.5,
-          "weight": 1.5,
-          "contribution": 0.75
-        },
-        "monthly_count_low": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        }
-      },
-      "neglect_score": 7.0,
-      "neglect_breakdown": {
-        "hits_no_assignee": {
-          "value": 1.0,
-          "weight": 3.0,
-          "contribution": 3.0
-        },
-        "hits_no_human_comments": {
-          "value": 1.0,
-          "weight": 2.5,
-          "contribution": 2.5
-        },
-        "high_hits_untriaged": {
-          "value": 0.0,
-          "weight": 2.0,
-          "contribution": 0.0
-        },
-        "days_since_human_comment": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "no_area_label": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        }
-      }
-    },
-    {
-      "number": 138301,
-      "title": "Test failure: NoCallback_RevokedCertificate_RevocationChecking_MatchesExpected",
-      "url": "https://github.com/dotnet/runtime/issues/138301",
-      "state": "OPEN",
-      "created_at": "2026-11-25T18:20:59Z",
-      "updated_at": "2027-01-01T21:41:32Z",
-      "author": "MihaZupan",
-      "assignees": [],
-      "labels": [
-        "area-System.Net.Security",
-        "blocking-clean-ci",
-        "Known Build Error"
-      ],
-      "area_label": "area-System.Net.Security",
-      "comment_count": 7,
-      "human_comment_count": 6,
-      "last_human_comment_date": "2026-12-30T02:12:49Z",
-      "last_human_comment_author": "lewing",
-      "reactions_count": 0,
-      "hits_24h": 12,
-      "hits_7d": 45,
-      "hits_30d": 274,
-      "error_pattern": "{\n  \"ErrorMessage\": [\"System.Net.Http.Functional.Tests.SocketsHttpHandler_HttpClientHandler_ServerCertificates_Test.NoCallback_RevokedCertificate_RevocationChecking_MatchesExpected(checkRevocation: True) [FAIL]\", \"Actual:   RevocationStatusUnknown\", \"Expected: Revoked\"],\n  \"ErrorPattern\": \"\",\n  \"BuildRetry\": false,\n  \"ExcludeConsoleLog\": false\n}",
-      "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1699336",
-      "has_blocking_label": true,
-      "has_untriaged_label": false,
-      "age_days": 37,
-      "last_human_activity_days": 2,
-      "assignee_display": "",
-      "urgency_score": 8.5,
-      "urgency_breakdown": {
-        "hits_24h": {
-          "value": 1.0,
-          "weight": 3.0,
-          "contribution": 3.0
-        },
-        "hits_7d": {
-          "value": 0.75,
-          "weight": 2.0,
-          "contribution": 1.5
-        },
-        "hit_trend": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "blocking_label": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "age_vs_hits": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        },
-        "no_assignee": {
-          "value": 1.0,
-          "weight": 1.0,
-          "contribution": 1.0
-        }
-      },
-      "staleness_score": 1.12,
-      "staleness_breakdown": {
-        "hits_24h_zero": {
-          "value": 0.0,
-          "weight": 3.0,
-          "contribution": 0.0
-        },
-        "hits_7d_zero": {
-          "value": 0.0,
-          "weight": 2.5,
-          "contribution": 0.0
-        },
-        "days_since_update": {
-          "value": 0.0,
-          "weight": 2.0,
-          "contribution": 0.0
-        },
-        "issue_age": {
-          "value": 0.75,
-          "weight": 1.5,
-          "contribution": 1.125
-        },
-        "monthly_count_low": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        }
-      },
-      "neglect_score": 3.0,
-      "neglect_breakdown": {
-        "hits_no_assignee": {
-          "value": 1.0,
-          "weight": 3.0,
-          "contribution": 3.0
-        },
-        "hits_no_human_comments": {
-          "value": 0.0,
-          "weight": 2.5,
-          "contribution": 0.0
-        },
-        "high_hits_untriaged": {
-          "value": 0.0,
-          "weight": 2.0,
-          "contribution": 0.0
-        },
-        "days_since_human_comment": {
-          "value": 0.0,
-          "weight": 1.5,
-          "contribution": 0.0
-        },
-        "no_area_label": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        }
-      }
-    },
-    {
       "number": 135718,
       "title": "TensorExtensionsSpanInSpanOut<Single> test failure",
       "url": "https://github.com/dotnet/runtime/issues/135718",
@@ -1858,7 +3188,7 @@
       "has_blocking_label": true,
       "has_untriaged_label": true,
       "age_days": 80,
-      "last_human_activity_days": 21,
+      "last_human_activity_days": 22,
       "assignee_display": "tannergooding",
       "urgency_score": 4.75,
       "urgency_breakdown": {
@@ -2160,126 +3490,6 @@
           "value": 0.5,
           "weight": 1.0,
           "contribution": 0.5
-        }
-      },
-      "neglect_score": 4.5,
-      "neglect_breakdown": {
-        "hits_no_assignee": {
-          "value": 1.0,
-          "weight": 3.0,
-          "contribution": 3.0
-        },
-        "hits_no_human_comments": {
-          "value": 0.0,
-          "weight": 2.5,
-          "contribution": 0.0
-        },
-        "high_hits_untriaged": {
-          "value": 0.0,
-          "weight": 2.0,
-          "contribution": 0.0
-        },
-        "days_since_human_comment": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "no_area_label": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        }
-      }
-    },
-    {
-      "number": 138400,
-      "title": "Test failure: System.Net.Security.Tests.CertificateValidationRemoteServer.ConnectWithRevocation_WithCallback",
-      "url": "https://github.com/dotnet/runtime/issues/138400",
-      "state": "OPEN",
-      "created_at": "2026-11-27T08:28:41Z",
-      "updated_at": "2027-01-01T20:41:38Z",
-      "author": "build-insights",
-      "assignees": [],
-      "labels": [
-        "area-System.Net.Security",
-        "blocking-clean-ci",
-        "Known Build Error"
-      ],
-      "area_label": "area-System.Net.Security",
-      "comment_count": 2,
-      "human_comment_count": 1,
-      "last_human_comment_date": "2026-12-08T17:17:10Z",
-      "last_human_comment_author": "RutulPatel8",
-      "reactions_count": 0,
-      "hits_24h": 10,
-      "hits_7d": 54,
-      "hits_30d": 494,
-      "error_pattern": "{\n  \"ErrorMessage\": \"Assert.Contains() Failure: Item not found in collection\",\n  \"BuildRetry\": false,\n  \"ExcludeConsoleLog\": false\n}",
-      "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1701053",
-      "has_blocking_label": true,
-      "has_untriaged_label": false,
-      "age_days": 35,
-      "last_human_activity_days": 24,
-      "assignee_display": "",
-      "urgency_score": 7.88,
-      "urgency_breakdown": {
-        "hits_24h": {
-          "value": 0.75,
-          "weight": 3.0,
-          "contribution": 2.25
-        },
-        "hits_7d": {
-          "value": 1.0,
-          "weight": 2.0,
-          "contribution": 2.0
-        },
-        "hit_trend": {
-          "value": 0.75,
-          "weight": 1.5,
-          "contribution": 1.125
-        },
-        "blocking_label": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "age_vs_hits": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        },
-        "no_assignee": {
-          "value": 1.0,
-          "weight": 1.0,
-          "contribution": 1.0
-        }
-      },
-      "staleness_score": 1.12,
-      "staleness_breakdown": {
-        "hits_24h_zero": {
-          "value": 0.0,
-          "weight": 3.0,
-          "contribution": 0.0
-        },
-        "hits_7d_zero": {
-          "value": 0.0,
-          "weight": 2.5,
-          "contribution": 0.0
-        },
-        "days_since_update": {
-          "value": 0.0,
-          "weight": 2.0,
-          "contribution": 0.0
-        },
-        "issue_age": {
-          "value": 0.75,
-          "weight": 1.5,
-          "contribution": 1.125
-        },
-        "monthly_count_low": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
         }
       },
       "neglect_score": 4.5,
@@ -2916,370 +4126,6 @@
       }
     },
     {
-      "number": 113060,
-      "title": "[Mono][10.0] Runtime test \"test76531\" fails in the LLVM (and mini) Full AOT configuration on linux-x64",
-      "url": "https://github.com/dotnet/runtime/issues/113060",
-      "state": "OPEN",
-      "created_at": "2025-03-03T09:08:48Z",
-      "updated_at": "2027-01-01T20:41:02Z",
-      "author": "simonrozsival",
-      "assignees": [],
-      "labels": [
-        "os-linux",
-        "arch-x64",
-        "area-Codegen-AOT-mono",
-        "Known Build Error"
-      ],
-      "area_label": "area-Codegen-AOT-mono",
-      "comment_count": 8,
-      "human_comment_count": 7,
-      "last_human_comment_date": "2026-07-17T11:19:06Z",
-      "last_human_comment_author": "vitek-karas",
-      "reactions_count": 0,
-      "hits_24h": 1,
-      "hits_7d": 5,
-      "hits_30d": 47,
-      "error_pattern": "{\r\n  \"ErrorPattern\": \"Failed to load AOT module '[^']+\\\\/test76531.dll.so' \\\\('[^']+\\\\/test76531.dll'\\\\) in aot-only mode.\",\r\n  \"BuildRetry\": false,\r\n  \"ExcludeConsoleLog\": false\r\n}",
-      "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=966760",
-      "has_blocking_label": false,
-      "has_untriaged_label": false,
-      "age_days": 669,
-      "last_human_activity_days": 168,
-      "assignee_display": "",
-      "urgency_score": 3.62,
-      "urgency_breakdown": {
-        "hits_24h": {
-          "value": 0.5,
-          "weight": 3.0,
-          "contribution": 1.5
-        },
-        "hits_7d": {
-          "value": 0.0,
-          "weight": 2.0,
-          "contribution": 0.0
-        },
-        "hit_trend": {
-          "value": 0.75,
-          "weight": 1.5,
-          "contribution": 1.125
-        },
-        "blocking_label": {
-          "value": 0.0,
-          "weight": 1.5,
-          "contribution": 0.0
-        },
-        "age_vs_hits": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        },
-        "no_assignee": {
-          "value": 1.0,
-          "weight": 1.0,
-          "contribution": 1.0
-        }
-      },
-      "staleness_score": 1.5,
-      "staleness_breakdown": {
-        "hits_24h_zero": {
-          "value": 0.0,
-          "weight": 3.0,
-          "contribution": 0.0
-        },
-        "hits_7d_zero": {
-          "value": 0.0,
-          "weight": 2.5,
-          "contribution": 0.0
-        },
-        "days_since_update": {
-          "value": 0.0,
-          "weight": 2.0,
-          "contribution": 0.0
-        },
-        "issue_age": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "monthly_count_low": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        }
-      },
-      "neglect_score": 4.5,
-      "neglect_breakdown": {
-        "hits_no_assignee": {
-          "value": 1.0,
-          "weight": 3.0,
-          "contribution": 3.0
-        },
-        "hits_no_human_comments": {
-          "value": 0.0,
-          "weight": 2.5,
-          "contribution": 0.0
-        },
-        "high_hits_untriaged": {
-          "value": 0.0,
-          "weight": 2.0,
-          "contribution": 0.0
-        },
-        "days_since_human_comment": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "no_area_label": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        }
-      }
-    },
-    {
-      "number": 107364,
-      "title": "Test assert failure in X509Certificates.Tests.RevocationTests.AiaTests.AiaAcceptsCertTypesAndIgnoresNonCertTypes",
-      "url": "https://github.com/dotnet/runtime/issues/107364",
-      "state": "OPEN",
-      "created_at": "2024-09-04T17:20:19Z",
-      "updated_at": "2027-01-01T20:40:58Z",
-      "author": "carlossanlop",
-      "assignees": [],
-      "labels": [
-        "area-System.Security",
-        "os-macos",
-        "Known Build Error"
-      ],
-      "area_label": "area-System.Security",
-      "comment_count": 32,
-      "human_comment_count": 23,
-      "last_human_comment_date": "2026-12-29T05:28:45Z",
-      "last_human_comment_author": "kartheekp-ms",
-      "reactions_count": 0,
-      "hits_24h": 7,
-      "hits_7d": 19,
-      "hits_30d": 368,
-      "error_pattern": "{\r\n  \"ErrorMessage\": [\r\n    \"Assert.NotEqual() Failure: Values are equal\",\r\n    \"at System.Security.Cryptography.X509Certificates.Tests.RevocationTests.AiaTests.AiaAcceptsCertTypesAndIgnoresNonCertTypes(AiaResponseKind aiaResponseKind, Boolean mustIgnore)\"\r\n  ],\r\n  \"ErrorPattern\": \"\",\r\n  \"BuildRetry\": false,\r\n  \"ExcludeConsoleLog\": false\r\n}",
-      "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=789147",
-      "has_blocking_label": false,
-      "has_untriaged_label": false,
-      "age_days": 849,
-      "last_human_activity_days": 3,
-      "assignee_display": "",
-      "urgency_score": 5.75,
-      "urgency_breakdown": {
-        "hits_24h": {
-          "value": 0.75,
-          "weight": 3.0,
-          "contribution": 2.25
-        },
-        "hits_7d": {
-          "value": 0.5,
-          "weight": 2.0,
-          "contribution": 1.0
-        },
-        "hit_trend": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "blocking_label": {
-          "value": 0.0,
-          "weight": 1.5,
-          "contribution": 0.0
-        },
-        "age_vs_hits": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        },
-        "no_assignee": {
-          "value": 1.0,
-          "weight": 1.0,
-          "contribution": 1.0
-        }
-      },
-      "staleness_score": 1.5,
-      "staleness_breakdown": {
-        "hits_24h_zero": {
-          "value": 0.0,
-          "weight": 3.0,
-          "contribution": 0.0
-        },
-        "hits_7d_zero": {
-          "value": 0.0,
-          "weight": 2.5,
-          "contribution": 0.0
-        },
-        "days_since_update": {
-          "value": 0.0,
-          "weight": 2.0,
-          "contribution": 0.0
-        },
-        "issue_age": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "monthly_count_low": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        }
-      },
-      "neglect_score": 3.75,
-      "neglect_breakdown": {
-        "hits_no_assignee": {
-          "value": 1.0,
-          "weight": 3.0,
-          "contribution": 3.0
-        },
-        "hits_no_human_comments": {
-          "value": 0.0,
-          "weight": 2.5,
-          "contribution": 0.0
-        },
-        "high_hits_untriaged": {
-          "value": 0.0,
-          "weight": 2.0,
-          "contribution": 0.0
-        },
-        "days_since_human_comment": {
-          "value": 0.5,
-          "weight": 1.5,
-          "contribution": 0.75
-        },
-        "no_area_label": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        }
-      }
-    },
-    {
-      "number": 102236,
-      "title": "Test failure: System.Security.Cryptography.X509Certificates.Tests.RevocationTests.AiaTests.DisableAiaOptionWorks",
-      "url": "https://github.com/dotnet/runtime/issues/102236",
-      "state": "OPEN",
-      "created_at": "2024-05-15T01:55:45Z",
-      "updated_at": "2027-01-01T20:40:56Z",
-      "author": "v-wenyuxu",
-      "assignees": [],
-      "labels": [
-        "arch-arm32",
-        "area-System.Security",
-        "os-linux",
-        "JitStress",
-        "blocking-clean-ci",
-        "Known Build Error"
-      ],
-      "area_label": "area-System.Security",
-      "comment_count": 17,
-      "human_comment_count": 15,
-      "last_human_comment_date": "2026-12-29T05:28:45Z",
-      "last_human_comment_author": "kartheekp-ms",
-      "reactions_count": 0,
-      "hits_24h": 8,
-      "hits_7d": 26,
-      "hits_30d": 392,
-      "error_pattern": "{\r\n  \"ErrorMessage\": [\r\n    \"Chain build with\",\r\n    \"at System.Security.Cryptography.X509Certificates.Tests.RevocationTests.AiaTests.DisableAiaOptionWorks()\",\r\n    \"(Xunit.Sdk.TrueException)\"\r\n  ],\r\n  \"ErrorPattern\": \"\",\r\n  \"BuildRetry\": false,\r\n  \"ExcludeConsoleLog\": false\r\n}",
-      "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=712715",
-      "has_blocking_label": true,
-      "has_untriaged_label": false,
-      "age_days": 961,
-      "last_human_activity_days": 3,
-      "assignee_display": "",
-      "urgency_score": 7.75,
-      "urgency_breakdown": {
-        "hits_24h": {
-          "value": 0.75,
-          "weight": 3.0,
-          "contribution": 2.25
-        },
-        "hits_7d": {
-          "value": 0.75,
-          "weight": 2.0,
-          "contribution": 1.5
-        },
-        "hit_trend": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "blocking_label": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "age_vs_hits": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        },
-        "no_assignee": {
-          "value": 1.0,
-          "weight": 1.0,
-          "contribution": 1.0
-        }
-      },
-      "staleness_score": 1.5,
-      "staleness_breakdown": {
-        "hits_24h_zero": {
-          "value": 0.0,
-          "weight": 3.0,
-          "contribution": 0.0
-        },
-        "hits_7d_zero": {
-          "value": 0.0,
-          "weight": 2.5,
-          "contribution": 0.0
-        },
-        "days_since_update": {
-          "value": 0.0,
-          "weight": 2.0,
-          "contribution": 0.0
-        },
-        "issue_age": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "monthly_count_low": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        }
-      },
-      "neglect_score": 3.75,
-      "neglect_breakdown": {
-        "hits_no_assignee": {
-          "value": 1.0,
-          "weight": 3.0,
-          "contribution": 3.0
-        },
-        "hits_no_human_comments": {
-          "value": 0.0,
-          "weight": 2.5,
-          "contribution": 0.0
-        },
-        "high_hits_untriaged": {
-          "value": 0.0,
-          "weight": 2.0,
-          "contribution": 0.0
-        },
-        "days_since_human_comment": {
-          "value": 0.5,
-          "weight": 1.5,
-          "contribution": 0.75
-        },
-        "no_area_label": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        }
-      }
-    },
-    {
       "number": 97020,
       "title": "System.IO.Tests.File_GetSetTimes_SafeFileHandle.WritingShouldUpdateWriteTime_After_SetLastAccessTime failing",
       "url": "https://github.com/dotnet/runtime/issues/97020",
@@ -3760,127 +4606,6 @@
       }
     },
     {
-      "number": 139703,
-      "title": "[ci-scan] Hang: SOS.Tests.ClrStackTests.ClrStack_Registers during LLDB startup on Linux",
-      "url": "https://github.com/dotnet/runtime/issues/139703",
-      "state": "OPEN",
-      "created_at": "2026-12-22T01:11:22Z",
-      "updated_at": "2027-01-01T18:41:33Z",
-      "author": "github-actions",
-      "assignees": [],
-      "labels": [
-        "blocking-clean-ci",
-        "untriaged",
-        "Known Build Error",
-        "agentic-workflows"
-      ],
-      "area_label": null,
-      "comment_count": 0,
-      "human_comment_count": 0,
-      "last_human_comment_date": null,
-      "last_human_comment_author": null,
-      "reactions_count": 0,
-      "hits_24h": 3,
-      "hits_7d": 15,
-      "hits_30d": 26,
-      "error_pattern": "{\n  \"ErrorMessage\": \"System.InvalidOperationException : phase=lldb command timed out\",\n  \"ErrorPattern\": \"\",\n  \"BuildRetry\": false,\n  \"ExcludeConsoleLog\": false\n}",
-      "build_link": "https://dev.azure.com/dnceng-public/public/\\_build/results?buildId=1741060",
-      "has_blocking_label": true,
-      "has_untriaged_label": true,
-      "age_days": 10,
-      "last_human_activity_days": null,
-      "assignee_display": "",
-      "urgency_score": 6.12,
-      "urgency_breakdown": {
-        "hits_24h": {
-          "value": 0.5,
-          "weight": 3.0,
-          "contribution": 1.5
-        },
-        "hits_7d": {
-          "value": 0.5,
-          "weight": 2.0,
-          "contribution": 1.0
-        },
-        "hit_trend": {
-          "value": 0.75,
-          "weight": 1.5,
-          "contribution": 1.125
-        },
-        "blocking_label": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "age_vs_hits": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        },
-        "no_assignee": {
-          "value": 1.0,
-          "weight": 1.0,
-          "contribution": 1.0
-        }
-      },
-      "staleness_score": 0.0,
-      "staleness_breakdown": {
-        "hits_24h_zero": {
-          "value": 0.0,
-          "weight": 3.0,
-          "contribution": 0.0
-        },
-        "hits_7d_zero": {
-          "value": 0.0,
-          "weight": 2.5,
-          "contribution": 0.0
-        },
-        "days_since_update": {
-          "value": 0.0,
-          "weight": 2.0,
-          "contribution": 0.0
-        },
-        "issue_age": {
-          "value": 0.0,
-          "weight": 1.5,
-          "contribution": 0.0
-        },
-        "monthly_count_low": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        }
-      },
-      "neglect_score": 8.0,
-      "neglect_breakdown": {
-        "hits_no_assignee": {
-          "value": 1.0,
-          "weight": 3.0,
-          "contribution": 3.0
-        },
-        "hits_no_human_comments": {
-          "value": 1.0,
-          "weight": 2.5,
-          "contribution": 2.5
-        },
-        "high_hits_untriaged": {
-          "value": 0.0,
-          "weight": 2.0,
-          "contribution": 0.0
-        },
-        "days_since_human_comment": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "no_area_label": {
-          "value": 1.0,
-          "weight": 1.0,
-          "contribution": 1.0
-        }
-      }
-    },
-    {
       "number": 139899,
       "title": "[ci-scan] Test failure: tvOS NativeAOT apps fail installation after signing is skipped",
       "url": "https://github.com/dotnet/runtime/issues/139899",
@@ -4150,7 +4875,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/\\_build/results?buildId=1663861",
       "has_blocking_label": true,
       "has_untriaged_label": true,
-      "age_days": 53,
+      "age_days": 54,
       "last_human_activity_days": 53,
       "assignee_display": "",
       "urgency_score": 6.5,
@@ -4272,7 +4997,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/\\_build/results?buildId=1659919",
       "has_blocking_label": true,
       "has_untriaged_label": false,
-      "age_days": 57,
+      "age_days": 58,
       "last_human_activity_days": 57,
       "assignee_display": "",
       "urgency_score": 6.5,
@@ -4638,7 +5363,7 @@
       "has_blocking_label": true,
       "has_untriaged_label": true,
       "age_days": 64,
-      "last_human_activity_days": 9,
+      "last_human_activity_days": 10,
       "assignee_display": "",
       "urgency_score": 2.5,
       "urgency_breakdown": {
@@ -4879,7 +5604,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/\\_build/results?buildId=1668850",
       "has_blocking_label": true,
       "has_untriaged_label": false,
-      "age_days": 53,
+      "age_days": 54,
       "last_human_activity_days": 50,
       "assignee_display": "",
       "urgency_score": 5.75,
@@ -5242,7 +5967,7 @@
       "has_blocking_label": true,
       "has_untriaged_label": true,
       "age_days": 38,
-      "last_human_activity_days": 34,
+      "last_human_activity_days": 35,
       "assignee_display": "",
       "urgency_score": 2.5,
       "urgency_breakdown": {
@@ -5367,8 +6092,8 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=1624450",
       "has_blocking_label": true,
       "has_untriaged_label": true,
-      "age_days": 85,
-      "last_human_activity_days": 83,
+      "age_days": 86,
+      "last_human_activity_days": 84,
       "assignee_display": "agocke, Copilot",
       "urgency_score": 1.5,
       "urgency_breakdown": {
@@ -5437,126 +6162,6 @@
           "value": 0.0,
           "weight": 3.0,
           "contribution": 0.0
-        },
-        "hits_no_human_comments": {
-          "value": 0.0,
-          "weight": 2.5,
-          "contribution": 0.0
-        },
-        "high_hits_untriaged": {
-          "value": 0.0,
-          "weight": 2.0,
-          "contribution": 0.0
-        },
-        "days_since_human_comment": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "no_area_label": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        }
-      }
-    },
-    {
-      "number": 134003,
-      "title": "[release/8.0][9.0][10.0] Android arm32 device not found (armeabi-v7a) recurring",
-      "url": "https://github.com/dotnet/runtime/issues/134003",
-      "state": "OPEN",
-      "created_at": "2026-09-15T22:51:54Z",
-      "updated_at": "2027-01-01T12:41:07Z",
-      "author": "ViveliDuCh",
-      "assignees": [],
-      "labels": [
-        "area-Infrastructure",
-        "untriaged",
-        "Known Build Error"
-      ],
-      "area_label": "area-Infrastructure",
-      "comment_count": 7,
-      "human_comment_count": 6,
-      "last_human_comment_date": "2026-11-03T07:35:22Z",
-      "last_human_comment_author": "ViveliDuCh",
-      "reactions_count": 0,
-      "hits_24h": 2,
-      "hits_7d": 10,
-      "hits_30d": 37,
-      "error_pattern": "{\r\n  \"ErrorMessage\": \"\",\r\n  \"ErrorPattern\": [\n    \"Failed to find compatible device:\\\\s*armeabi-v7a\",\n    \"^XHarness exit code:\\\\s*81 \\\\(DEVICE_NOT_FOUND\\\\)\\\\s*$\"\n  ],\r\n  \"BuildRetry\": true,\r\n  \"ExcludeConsoleLog\": false\r\n}",
-      "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=1597620",
-      "has_blocking_label": false,
-      "has_untriaged_label": true,
-      "age_days": 108,
-      "last_human_activity_days": 59,
-      "assignee_display": "",
-      "urgency_score": 4.62,
-      "urgency_breakdown": {
-        "hits_24h": {
-          "value": 0.5,
-          "weight": 3.0,
-          "contribution": 1.5
-        },
-        "hits_7d": {
-          "value": 0.5,
-          "weight": 2.0,
-          "contribution": 1.0
-        },
-        "hit_trend": {
-          "value": 0.75,
-          "weight": 1.5,
-          "contribution": 1.125
-        },
-        "blocking_label": {
-          "value": 0.0,
-          "weight": 1.5,
-          "contribution": 0.0
-        },
-        "age_vs_hits": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        },
-        "no_assignee": {
-          "value": 1.0,
-          "weight": 1.0,
-          "contribution": 1.0
-        }
-      },
-      "staleness_score": 1.5,
-      "staleness_breakdown": {
-        "hits_24h_zero": {
-          "value": 0.0,
-          "weight": 3.0,
-          "contribution": 0.0
-        },
-        "hits_7d_zero": {
-          "value": 0.0,
-          "weight": 2.5,
-          "contribution": 0.0
-        },
-        "days_since_update": {
-          "value": 0.0,
-          "weight": 2.0,
-          "contribution": 0.0
-        },
-        "issue_age": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "monthly_count_low": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        }
-      },
-      "neglect_score": 4.5,
-      "neglect_breakdown": {
-        "hits_no_assignee": {
-          "value": 1.0,
-          "weight": 3.0,
-          "contribution": 3.0
         },
         "hits_no_human_comments": {
           "value": 0.0,
@@ -5849,7 +6454,7 @@
       "has_blocking_label": true,
       "has_untriaged_label": false,
       "age_days": 81,
-      "last_human_activity_days": 30,
+      "last_human_activity_days": 31,
       "assignee_display": "",
       "urgency_score": 2.5,
       "urgency_breakdown": {
@@ -5970,7 +6575,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/\\_build/results?buildId=1663860",
       "has_blocking_label": true,
       "has_untriaged_label": true,
-      "age_days": 53,
+      "age_days": 54,
       "last_human_activity_days": 21,
       "assignee_display": "",
       "urgency_score": 2.5,
@@ -6332,7 +6937,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1725884",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 18,
+      "age_days": 19,
       "last_human_activity_days": 17,
       "assignee_display": "",
       "urgency_score": 1.0,
@@ -6453,7 +7058,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1681777",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 46,
+      "age_days": 47,
       "last_human_activity_days": null,
       "assignee_display": "",
       "urgency_score": 1.0,
@@ -6575,7 +7180,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/\\_build/results?buildId=1669824",
       "has_blocking_label": true,
       "has_untriaged_label": true,
-      "age_days": 52,
+      "age_days": 53,
       "last_human_activity_days": null,
       "assignee_display": "",
       "urgency_score": 5.5,
@@ -7428,7 +8033,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=1523377",
       "has_blocking_label": true,
       "has_untriaged_label": false,
-      "age_days": 157,
+      "age_days": 158,
       "last_human_activity_days": 120,
       "assignee_display": "janvorli",
       "urgency_score": 1.5,
@@ -7911,7 +8516,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1693819",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 39,
+      "age_days": 40,
       "last_human_activity_days": 35,
       "assignee_display": "",
       "urgency_score": 1.0,
@@ -7981,128 +8586,6 @@
           "value": 1.0,
           "weight": 3.0,
           "contribution": 3.0
-        },
-        "hits_no_human_comments": {
-          "value": 0.0,
-          "weight": 2.5,
-          "contribution": 0.0
-        },
-        "high_hits_untriaged": {
-          "value": 0.0,
-          "weight": 2.0,
-          "contribution": 0.0
-        },
-        "days_since_human_comment": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "no_area_label": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        }
-      }
-    },
-    {
-      "number": 134884,
-      "title": "Test failure: ServerDisconnectDuringSetup_PropagatesMeaningfulException",
-      "url": "https://github.com/dotnet/runtime/issues/134884",
-      "state": "OPEN",
-      "created_at": "2026-09-29T21:46:26Z",
-      "updated_at": "2027-01-01T01:36:49Z",
-      "author": "vcsjones",
-      "assignees": [
-        "iremyux"
-      ],
-      "labels": [
-        "area-System.Net.Http",
-        "blocking-clean-ci",
-        "Known Build Error"
-      ],
-      "area_label": "area-System.Net.Http",
-      "comment_count": 2,
-      "human_comment_count": 1,
-      "last_human_comment_date": "2026-10-15T01:31:11Z",
-      "last_human_comment_author": "VincentBu",
-      "reactions_count": 0,
-      "hits_24h": 1,
-      "hits_7d": 1,
-      "hits_30d": 19,
-      "error_pattern": "{\n  \"ErrorMessage\": [\"ServerDisconnectDuringSetup_PropagatesMeaningfulException\", \"Assert.Equal() Failure: Values differ\", \"Expected: InvalidResponse\", \"Actual:   Unknown\"],\n  \"ErrorPattern\": \"\",\n  \"BuildRetry\": false,\n  \"ExcludeConsoleLog\": false\n}",
-      "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1616429",
-      "has_blocking_label": true,
-      "has_untriaged_label": false,
-      "age_days": 94,
-      "last_human_activity_days": 78,
-      "assignee_display": "iremyux",
-      "urgency_score": 4.5,
-      "urgency_breakdown": {
-        "hits_24h": {
-          "value": 0.5,
-          "weight": 3.0,
-          "contribution": 1.5
-        },
-        "hits_7d": {
-          "value": 0.0,
-          "weight": 2.0,
-          "contribution": 0.0
-        },
-        "hit_trend": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "blocking_label": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "age_vs_hits": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        },
-        "no_assignee": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        }
-      },
-      "staleness_score": 2.0,
-      "staleness_breakdown": {
-        "hits_24h_zero": {
-          "value": 0.0,
-          "weight": 3.0,
-          "contribution": 0.0
-        },
-        "hits_7d_zero": {
-          "value": 0.0,
-          "weight": 2.5,
-          "contribution": 0.0
-        },
-        "days_since_update": {
-          "value": 0.0,
-          "weight": 2.0,
-          "contribution": 0.0
-        },
-        "issue_age": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "monthly_count_low": {
-          "value": 0.5,
-          "weight": 1.0,
-          "contribution": 0.5
-        }
-      },
-      "neglect_score": 1.5,
-      "neglect_breakdown": {
-        "hits_no_assignee": {
-          "value": 0.0,
-          "weight": 3.0,
-          "contribution": 0.0
         },
         "hits_no_human_comments": {
           "value": 0.0,
@@ -8218,246 +8701,6 @@
           "value": 0.5,
           "weight": 1.0,
           "contribution": 0.5
-        }
-      },
-      "neglect_score": 4.5,
-      "neglect_breakdown": {
-        "hits_no_assignee": {
-          "value": 1.0,
-          "weight": 3.0,
-          "contribution": 3.0
-        },
-        "hits_no_human_comments": {
-          "value": 0.0,
-          "weight": 2.5,
-          "contribution": 0.0
-        },
-        "high_hits_untriaged": {
-          "value": 0.0,
-          "weight": 2.0,
-          "contribution": 0.0
-        },
-        "days_since_human_comment": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "no_area_label": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        }
-      }
-    },
-    {
-      "number": 112557,
-      "title": "[linux-x64] [mono-aot] [10.0] Test `Runtime_101731.TestConvertToInt64NativeSingle(3.4028235E+38)` returns exit code 22",
-      "url": "https://github.com/dotnet/runtime/issues/112557",
-      "state": "OPEN",
-      "created_at": "2025-02-14T08:45:34Z",
-      "updated_at": "2027-01-01T01:36:28Z",
-      "author": "kotlarmilos",
-      "assignees": [],
-      "labels": [
-        "os-linux",
-        "blocking-clean-ci",
-        "area-Infrastructure-mono",
-        "Known Build Error"
-      ],
-      "area_label": "area-Infrastructure-mono",
-      "comment_count": 8,
-      "human_comment_count": 7,
-      "last_human_comment_date": "2026-12-14T11:06:46Z",
-      "last_human_comment_author": "sdcb",
-      "reactions_count": 0,
-      "hits_24h": 1,
-      "hits_7d": 3,
-      "hits_30d": 40,
-      "error_pattern": "{\n  \"ErrorMessage\": [\"Runtime_101731.TestConvertToInt64NativeSingle\", \"App Exit Code: 22\"],\n  \"BuildRetry\": false,\n  \"ExcludeConsoleLog\": false\n}",
-      "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=951764&view=logs&j=d25dc2c0-518b-5583-f661-5ac905106679&t=71272a74-32ba-5286-2b9e-67c15e9af4ee",
-      "has_blocking_label": true,
-      "has_untriaged_label": false,
-      "age_days": 686,
-      "last_human_activity_days": 18,
-      "assignee_display": "",
-      "urgency_score": 5.5,
-      "urgency_breakdown": {
-        "hits_24h": {
-          "value": 0.5,
-          "weight": 3.0,
-          "contribution": 1.5
-        },
-        "hits_7d": {
-          "value": 0.0,
-          "weight": 2.0,
-          "contribution": 0.0
-        },
-        "hit_trend": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "blocking_label": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "age_vs_hits": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        },
-        "no_assignee": {
-          "value": 1.0,
-          "weight": 1.0,
-          "contribution": 1.0
-        }
-      },
-      "staleness_score": 1.5,
-      "staleness_breakdown": {
-        "hits_24h_zero": {
-          "value": 0.0,
-          "weight": 3.0,
-          "contribution": 0.0
-        },
-        "hits_7d_zero": {
-          "value": 0.0,
-          "weight": 2.5,
-          "contribution": 0.0
-        },
-        "days_since_update": {
-          "value": 0.0,
-          "weight": 2.0,
-          "contribution": 0.0
-        },
-        "issue_age": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "monthly_count_low": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        }
-      },
-      "neglect_score": 4.5,
-      "neglect_breakdown": {
-        "hits_no_assignee": {
-          "value": 1.0,
-          "weight": 3.0,
-          "contribution": 3.0
-        },
-        "hits_no_human_comments": {
-          "value": 0.0,
-          "weight": 2.5,
-          "contribution": 0.0
-        },
-        "high_hits_untriaged": {
-          "value": 0.0,
-          "weight": 2.0,
-          "contribution": 0.0
-        },
-        "days_since_human_comment": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "no_area_label": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        }
-      }
-    },
-    {
-      "number": 112093,
-      "title": "[linux_x64_minifullaot/llvmfullaot, 10.0] class loader exception type assertion fails",
-      "url": "https://github.com/dotnet/runtime/issues/112093",
-      "state": "OPEN",
-      "created_at": "2025-02-03T12:24:17Z",
-      "updated_at": "2027-01-01T01:36:27Z",
-      "author": "jkurdek",
-      "assignees": [],
-      "labels": [
-        "area-Codegen-AOT-mono",
-        "Known Build Error"
-      ],
-      "area_label": "area-Codegen-AOT-mono",
-      "comment_count": 8,
-      "human_comment_count": 7,
-      "last_human_comment_date": "2026-07-17T11:17:34Z",
-      "last_human_comment_author": "vitek-karas",
-      "reactions_count": 0,
-      "hits_24h": 1,
-      "hits_7d": 3,
-      "hits_30d": 40,
-      "error_pattern": "{\n  \"ErrorMessage\": \"Failed test: Loader/classloader/explicitlayout/objrefandnonobjrefoverlap/case13/case13.cmd\",\n  \"BuildRetry\": false,\n  \"ExcludeConsoleLog\": false\n}",
-      "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=972237",
-      "has_blocking_label": false,
-      "has_untriaged_label": false,
-      "age_days": 697,
-      "last_human_activity_days": 168,
-      "assignee_display": "",
-      "urgency_score": 4.0,
-      "urgency_breakdown": {
-        "hits_24h": {
-          "value": 0.5,
-          "weight": 3.0,
-          "contribution": 1.5
-        },
-        "hits_7d": {
-          "value": 0.0,
-          "weight": 2.0,
-          "contribution": 0.0
-        },
-        "hit_trend": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "blocking_label": {
-          "value": 0.0,
-          "weight": 1.5,
-          "contribution": 0.0
-        },
-        "age_vs_hits": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        },
-        "no_assignee": {
-          "value": 1.0,
-          "weight": 1.0,
-          "contribution": 1.0
-        }
-      },
-      "staleness_score": 1.5,
-      "staleness_breakdown": {
-        "hits_24h_zero": {
-          "value": 0.0,
-          "weight": 3.0,
-          "contribution": 0.0
-        },
-        "hits_7d_zero": {
-          "value": 0.0,
-          "weight": 2.5,
-          "contribution": 0.0
-        },
-        "days_since_update": {
-          "value": 0.0,
-          "weight": 2.0,
-          "contribution": 0.0
-        },
-        "issue_age": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "monthly_count_low": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
         }
       },
       "neglect_score": 4.5,
@@ -8638,8 +8881,8 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1672275",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 51,
-      "last_human_activity_days": 2,
+      "age_days": 52,
+      "last_human_activity_days": 3,
       "assignee_display": "",
       "urgency_score": 1.0,
       "urgency_breakdown": {
@@ -8702,7 +8945,7 @@
           "contribution": 0.0
         }
       },
-      "neglect_score": 3.0,
+      "neglect_score": 3.75,
       "neglect_breakdown": {
         "hits_no_assignee": {
           "value": 1.0,
@@ -8720,9 +8963,9 @@
           "contribution": 0.0
         },
         "days_since_human_comment": {
-          "value": 0.0,
+          "value": 0.5,
           "weight": 1.5,
-          "contribution": 0.0
+          "contribution": 0.75
         },
         "no_area_label": {
           "value": 0.0,
@@ -8885,8 +9128,8 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=580195",
       "has_blocking_label": true,
       "has_untriaged_label": false,
-      "age_days": 1039,
-      "last_human_activity_days": 57,
+      "age_days": 1040,
+      "last_human_activity_days": 58,
       "assignee_display": "",
       "urgency_score": 2.5,
       "urgency_breakdown": {
@@ -9606,7 +9849,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1650408",
       "has_blocking_label": false,
       "has_untriaged_label": false,
-      "age_days": 65,
+      "age_days": 66,
       "last_human_activity_days": 62,
       "assignee_display": "",
       "urgency_score": 1.0,
@@ -10574,7 +10817,7 @@
       "has_blocking_label": true,
       "has_untriaged_label": true,
       "age_days": 98,
-      "last_human_activity_days": 91,
+      "last_human_activity_days": 92,
       "assignee_display": "",
       "urgency_score": 2.5,
       "urgency_breakdown": {
@@ -10942,8 +11185,8 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=878786&view=ms.vss-test-web.build-test-results-tab&runId=22948170&resultId=118344&paneView=debug",
       "has_blocking_label": false,
       "has_untriaged_label": false,
-      "age_days": 766,
-      "last_human_activity_days": 272,
+      "age_days": 767,
+      "last_human_activity_days": 273,
       "assignee_display": "janvorli",
       "urgency_score": 0.0,
       "urgency_breakdown": {
@@ -11160,8 +11403,8 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1745727",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 8,
-      "last_human_activity_days": 8,
+      "age_days": 9,
+      "last_human_activity_days": 9,
       "assignee_display": "",
       "urgency_score": 1.0,
       "urgency_breakdown": {
@@ -11282,7 +11525,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=1584171",
       "has_blocking_label": true,
       "has_untriaged_label": true,
-      "age_days": 116,
+      "age_days": 117,
       "last_human_activity_days": 22,
       "assignee_display": "",
       "urgency_score": 2.5,
@@ -11766,7 +12009,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/\\_build/results?buildId=1748642",
       "has_blocking_label": true,
       "has_untriaged_label": true,
-      "age_days": 2,
+      "age_days": 3,
       "last_human_activity_days": null,
       "assignee_display": "",
       "urgency_score": 2.5,
@@ -11887,7 +12130,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/\\_build/results?buildId=1748642",
       "has_blocking_label": true,
       "has_untriaged_label": true,
-      "age_days": 2,
+      "age_days": 3,
       "last_human_activity_days": null,
       "assignee_display": "",
       "urgency_score": 2.5,
@@ -12008,8 +12251,8 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=1745441",
       "has_blocking_label": true,
       "has_untriaged_label": true,
-      "age_days": 8,
-      "last_human_activity_days": 8,
+      "age_days": 9,
+      "last_human_activity_days": 9,
       "assignee_display": "",
       "urgency_score": 2.5,
       "urgency_breakdown": {
@@ -12252,8 +12495,8 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1639291",
       "has_blocking_label": false,
       "has_untriaged_label": false,
-      "age_days": 74,
-      "last_human_activity_days": 4,
+      "age_days": 75,
+      "last_human_activity_days": 5,
       "assignee_display": "AndyAyersMS",
       "urgency_score": 0.0,
       "urgency_breakdown": {
@@ -12376,8 +12619,8 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1622784",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 85,
-      "last_human_activity_days": 67,
+      "age_days": 86,
+      "last_human_activity_days": 68,
       "assignee_display": "agocke, Copilot",
       "urgency_score": 0.0,
       "urgency_breakdown": {
@@ -12620,7 +12863,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=1484680",
       "has_blocking_label": true,
       "has_untriaged_label": false,
-      "age_days": 186,
+      "age_days": 187,
       "last_human_activity_days": null,
       "assignee_display": "",
       "urgency_score": 2.5,
@@ -12741,8 +12984,8 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1682111",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 45,
-      "last_human_activity_days": 32,
+      "age_days": 46,
+      "last_human_activity_days": 33,
       "assignee_display": "",
       "urgency_score": 1.0,
       "urgency_breakdown": {
@@ -13107,7 +13350,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1694023",
       "has_blocking_label": false,
       "has_untriaged_label": false,
-      "age_days": 94,
+      "age_days": 95,
       "last_human_activity_days": 37,
       "assignee_display": "AndyAyersMS",
       "urgency_score": 0.0,
@@ -13445,7 +13688,7 @@
       "has_blocking_label": false,
       "has_untriaged_label": false,
       "age_days": 2037,
-      "last_human_activity_days": 176,
+      "last_human_activity_days": 177,
       "assignee_display": "",
       "urgency_score": 1.0,
       "urgency_breakdown": {
@@ -13686,7 +13929,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1410064",
       "has_blocking_label": false,
       "has_untriaged_label": false,
-      "age_days": 239,
+      "age_days": 240,
       "last_human_activity_days": 150,
       "assignee_display": "VSadov",
       "urgency_score": 0.0,
@@ -13807,7 +14050,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1682041",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 45,
+      "age_days": 46,
       "last_human_activity_days": null,
       "assignee_display": "",
       "urgency_score": 1.0,
@@ -14143,7 +14386,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1643300",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 71,
+      "age_days": 72,
       "last_human_activity_days": null,
       "assignee_display": "",
       "urgency_score": 1.0,
@@ -14384,7 +14627,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1693626",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 39,
+      "age_days": 40,
       "last_human_activity_days": 17,
       "assignee_display": "",
       "urgency_score": 1.0,
@@ -14505,8 +14748,8 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1689546",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 42,
-      "last_human_activity_days": 17,
+      "age_days": 43,
+      "last_human_activity_days": 18,
       "assignee_display": "",
       "urgency_score": 1.0,
       "urgency_breakdown": {
@@ -14868,7 +15111,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=1582322",
       "has_blocking_label": true,
       "has_untriaged_label": false,
-      "age_days": 117,
+      "age_days": 118,
       "last_human_activity_days": 42,
       "assignee_display": "",
       "urgency_score": 2.5,
@@ -15232,7 +15475,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1726799",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 17,
+      "age_days": 18,
       "last_human_activity_days": 17,
       "assignee_display": "",
       "urgency_score": 1.0,
@@ -15353,7 +15596,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1748533",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 3,
+      "age_days": 4,
       "last_human_activity_days": null,
       "assignee_display": "",
       "urgency_score": 1.0,
@@ -15474,7 +15717,7 @@
       "has_blocking_label": true,
       "has_untriaged_label": false,
       "age_days": 124,
-      "last_human_activity_days": 2,
+      "last_human_activity_days": 3,
       "assignee_display": "",
       "urgency_score": 2.5,
       "urgency_breakdown": {
@@ -15537,7 +15780,7 @@
           "contribution": 1.0
         }
       },
-      "neglect_score": 0.0,
+      "neglect_score": 0.75,
       "neglect_breakdown": {
         "hits_no_assignee": {
           "value": 0.0,
@@ -15555,9 +15798,9 @@
           "contribution": 0.0
         },
         "days_since_human_comment": {
-          "value": 0.0,
+          "value": 0.5,
           "weight": 1.5,
-          "contribution": 0.0
+          "contribution": 0.75
         },
         "no_area_label": {
           "value": 0.0,
@@ -15594,8 +15837,8 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1703918",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 32,
-      "last_human_activity_days": 32,
+      "age_days": 33,
+      "last_human_activity_days": 33,
       "assignee_display": "",
       "urgency_score": 1.0,
       "urgency_breakdown": {
@@ -15714,7 +15957,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=1680493",
       "has_blocking_label": true,
       "has_untriaged_label": false,
-      "age_days": 48,
+      "age_days": 49,
       "last_human_activity_days": 46,
       "assignee_display": "",
       "urgency_score": 2.5,
@@ -16077,8 +16320,8 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1604016",
       "has_blocking_label": false,
       "has_untriaged_label": false,
-      "age_days": 101,
-      "last_human_activity_days": 101,
+      "age_days": 102,
+      "last_human_activity_days": 102,
       "assignee_display": "",
       "urgency_score": 1.0,
       "urgency_breakdown": {
@@ -16199,7 +16442,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1703853",
       "has_blocking_label": false,
       "has_untriaged_label": false,
-      "age_days": 32,
+      "age_days": 33,
       "last_human_activity_days": 21,
       "assignee_display": "jakobbotsch",
       "urgency_score": 0.0,
@@ -16319,7 +16562,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=1641185",
       "has_blocking_label": true,
       "has_untriaged_label": false,
-      "age_days": 73,
+      "age_days": 74,
       "last_human_activity_days": 10,
       "assignee_display": "",
       "urgency_score": 2.5,
@@ -16655,128 +16898,6 @@
       }
     },
     {
-      "number": 135782,
-      "title": "[Test Failure] Http1ResponseStreamZeroByteReadTest.ZeroByteRead_BlocksUntilDataIsAvailable fails with Assert.False() on Android, Linux and macOS",
-      "url": "https://github.com/dotnet/runtime/issues/135782",
-      "state": "OPEN",
-      "created_at": "2026-10-14T17:57:37Z",
-      "updated_at": "2026-12-28T11:21:36Z",
-      "author": "ViveliDuCh",
-      "assignees": [],
-      "labels": [
-        "area-System.Net.Http",
-        "blocking-clean-ci",
-        "os-android",
-        "untriaged",
-        "Known Build Error"
-      ],
-      "area_label": "area-System.Net.Http",
-      "comment_count": 4,
-      "human_comment_count": 2,
-      "last_human_comment_date": "2026-10-14T19:37:20Z",
-      "last_human_comment_author": "tannergooding",
-      "reactions_count": 0,
-      "hits_24h": 0,
-      "hits_7d": 0,
-      "hits_30d": 9,
-      "error_pattern": "{\n  \"ErrorMessage\": \"\",\n  \"ErrorPattern\": \"\\\\[FAIL\\\\] System\\\\.Net\\\\.Http\\\\.Functional\\\\.Tests\\\\.Http1ResponseStreamZeroByteReadTest\\\\.ZeroByteRead_BlocksUntilDataIsAvailable\\\\(|System\\\\.Net\\\\.Http\\\\.Functional\\\\.Tests\\\\.Http1ResponseStreamZeroByteReadTest\\\\.ZeroByteRead_BlocksUntilDataIsAvailable\\\\([^)]*\\\\) \\\\[FAIL\\\\]\",\n  \"BuildRetry\": false,\n  \"ExcludeConsoleLog\": false\n}",
-      "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=1634730",
-      "has_blocking_label": true,
-      "has_untriaged_label": true,
-      "age_days": 79,
-      "last_human_activity_days": 79,
-      "assignee_display": "",
-      "urgency_score": 2.5,
-      "urgency_breakdown": {
-        "hits_24h": {
-          "value": 0.0,
-          "weight": 3.0,
-          "contribution": 0.0
-        },
-        "hits_7d": {
-          "value": 0.0,
-          "weight": 2.0,
-          "contribution": 0.0
-        },
-        "hit_trend": {
-          "value": 0.0,
-          "weight": 1.5,
-          "contribution": 0.0
-        },
-        "blocking_label": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "age_vs_hits": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        },
-        "no_assignee": {
-          "value": 1.0,
-          "weight": 1.0,
-          "contribution": 1.0
-        }
-      },
-      "staleness_score": 7.5,
-      "staleness_breakdown": {
-        "hits_24h_zero": {
-          "value": 1.0,
-          "weight": 3.0,
-          "contribution": 3.0
-        },
-        "hits_7d_zero": {
-          "value": 1.0,
-          "weight": 2.5,
-          "contribution": 2.5
-        },
-        "days_since_update": {
-          "value": 0.0,
-          "weight": 2.0,
-          "contribution": 0.0
-        },
-        "issue_age": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "monthly_count_low": {
-          "value": 0.5,
-          "weight": 1.0,
-          "contribution": 0.5
-        }
-      },
-      "neglect_score": 1.5,
-      "neglect_breakdown": {
-        "hits_no_assignee": {
-          "value": 0.0,
-          "weight": 3.0,
-          "contribution": 0.0
-        },
-        "hits_no_human_comments": {
-          "value": 0.0,
-          "weight": 2.5,
-          "contribution": 0.0
-        },
-        "high_hits_untriaged": {
-          "value": 0.0,
-          "weight": 2.0,
-          "contribution": 0.0
-        },
-        "days_since_human_comment": {
-          "value": 1.0,
-          "weight": 1.5,
-          "contribution": 1.5
-        },
-        "no_area_label": {
-          "value": 0.0,
-          "weight": 1.0,
-          "contribution": 0.0
-        }
-      }
-    },
-    {
       "number": 139936,
       "title": "Test failure: System.Threading.Tests.ManualResetEventCancellationTests.CancelWaitersOneByOne",
       "url": "https://github.com/dotnet/runtime/issues/139936",
@@ -16804,7 +16925,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1748161",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 4,
+      "age_days": 5,
       "last_human_activity_days": null,
       "assignee_display": "",
       "urgency_score": 1.0,
@@ -17046,7 +17167,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1715772",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 22,
+      "age_days": 23,
       "last_human_activity_days": null,
       "assignee_display": "",
       "urgency_score": 1.0,
@@ -17167,8 +17288,8 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1685035",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 81,
-      "last_human_activity_days": 44,
+      "age_days": 82,
+      "last_human_activity_days": 45,
       "assignee_display": "",
       "urgency_score": 1.0,
       "urgency_breakdown": {
@@ -17288,7 +17409,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/\\_build/results?buildId=1732643",
       "has_blocking_label": true,
       "has_untriaged_label": true,
-      "age_days": 14,
+      "age_days": 15,
       "last_human_activity_days": null,
       "assignee_display": "",
       "urgency_score": 2.5,
@@ -17532,7 +17653,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=973726",
       "has_blocking_label": false,
       "has_untriaged_label": false,
-      "age_days": 2807,
+      "age_days": 2808,
       "last_human_activity_days": 46,
       "assignee_display": "tmds",
       "urgency_score": 0.0,
@@ -17773,8 +17894,8 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=1684396",
       "has_blocking_label": true,
       "has_untriaged_label": false,
-      "age_days": 45,
-      "last_human_activity_days": 30,
+      "age_days": 46,
+      "last_human_activity_days": 31,
       "assignee_display": "",
       "urgency_score": 2.5,
       "urgency_breakdown": {
@@ -18021,7 +18142,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=1081377&view=ms.vss-test-web.build-test-results-tab&runId=29402634&resultId=110898&paneView=debug",
       "has_blocking_label": true,
       "has_untriaged_label": false,
-      "age_days": 550,
+      "age_days": 551,
       "last_human_activity_days": 41,
       "assignee_display": "jakobbotsch",
       "urgency_score": 1.5,
@@ -18143,7 +18264,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1741587",
       "has_blocking_label": false,
       "has_untriaged_label": false,
-      "age_days": 10,
+      "age_days": 11,
       "last_human_activity_days": 10,
       "assignee_display": "AndyAyersMS",
       "urgency_score": 0.0,
@@ -18971,7 +19092,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1689546",
       "has_blocking_label": false,
       "has_untriaged_label": false,
-      "age_days": 42,
+      "age_days": 43,
       "last_human_activity_days": null,
       "assignee_display": "",
       "urgency_score": 1.0,
@@ -19368,7 +19489,7 @@
           "contribution": 1.0
         }
       },
-      "staleness_score": 8.0,
+      "staleness_score": 9.0,
       "staleness_breakdown": {
         "hits_24h_zero": {
           "value": 1.0,
@@ -19381,9 +19502,9 @@
           "contribution": 2.5
         },
         "days_since_update": {
-          "value": 0.0,
+          "value": 0.5,
           "weight": 2.0,
-          "contribution": 0.0
+          "contribution": 1.0
         },
         "issue_age": {
           "value": 1.0,
@@ -19456,7 +19577,7 @@
       "has_blocking_label": true,
       "has_untriaged_label": false,
       "age_days": 304,
-      "last_human_activity_days": 57,
+      "last_human_activity_days": 58,
       "assignee_display": "wfurt",
       "urgency_score": 1.5,
       "urgency_breakdown": {
@@ -19491,7 +19612,7 @@
           "contribution": 0.0
         }
       },
-      "staleness_score": 8.0,
+      "staleness_score": 9.0,
       "staleness_breakdown": {
         "hits_24h_zero": {
           "value": 1.0,
@@ -19504,9 +19625,9 @@
           "contribution": 2.5
         },
         "days_since_update": {
-          "value": 0.0,
+          "value": 0.5,
           "weight": 2.0,
-          "contribution": 0.0
+          "contribution": 1.0
         },
         "issue_age": {
           "value": 1.0,
@@ -19612,7 +19733,7 @@
           "contribution": 1.0
         }
       },
-      "staleness_score": 7.0,
+      "staleness_score": 8.0,
       "staleness_breakdown": {
         "hits_24h_zero": {
           "value": 1.0,
@@ -19625,9 +19746,9 @@
           "contribution": 2.5
         },
         "days_since_update": {
-          "value": 0.0,
+          "value": 0.5,
           "weight": 2.0,
-          "contribution": 0.0
+          "contribution": 1.0
         },
         "issue_age": {
           "value": 1.0,
@@ -19701,7 +19822,7 @@
       "has_blocking_label": true,
       "has_untriaged_label": false,
       "age_days": 527,
-      "last_human_activity_days": 277,
+      "last_human_activity_days": 278,
       "assignee_display": "akoeplinger",
       "urgency_score": 1.5,
       "urgency_breakdown": {
@@ -19736,7 +19857,7 @@
           "contribution": 0.0
         }
       },
-      "staleness_score": 8.0,
+      "staleness_score": 9.0,
       "staleness_breakdown": {
         "hits_24h_zero": {
           "value": 1.0,
@@ -19749,9 +19870,9 @@
           "contribution": 2.5
         },
         "days_since_update": {
-          "value": 0.0,
+          "value": 0.5,
           "weight": 2.0,
-          "contribution": 0.0
+          "contribution": 1.0
         },
         "issue_age": {
           "value": 1.0,
@@ -19821,8 +19942,8 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1694552",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 38,
-      "last_human_activity_days": 38,
+      "age_days": 39,
+      "last_human_activity_days": 39,
       "assignee_display": "",
       "urgency_score": 1.0,
       "urgency_breakdown": {
@@ -20401,7 +20522,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1618332",
       "has_blocking_label": true,
       "has_untriaged_label": false,
-      "age_days": 92,
+      "age_days": 93,
       "last_human_activity_days": 91,
       "assignee_display": "kkokosa",
       "urgency_score": 1.5,
@@ -20522,7 +20643,7 @@
       "has_blocking_label": true,
       "has_untriaged_label": false,
       "age_days": 92,
-      "last_human_activity_days": 75,
+      "last_human_activity_days": 76,
       "assignee_display": "",
       "urgency_score": 2.5,
       "urgency_breakdown": {
@@ -21977,7 +22098,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1102265",
       "has_blocking_label": false,
       "has_untriaged_label": false,
-      "age_days": 527,
+      "age_days": 528,
       "last_human_activity_days": 344,
       "assignee_display": "pavelsavara",
       "urgency_score": 0.0,
@@ -22219,7 +22340,7 @@
       "has_blocking_label": true,
       "has_untriaged_label": true,
       "age_days": 94,
-      "last_human_activity_days": 83,
+      "last_human_activity_days": 84,
       "assignee_display": "",
       "urgency_score": 2.5,
       "urgency_breakdown": {
@@ -22340,7 +22461,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1729829",
       "has_blocking_label": false,
       "has_untriaged_label": false,
-      "age_days": 16,
+      "age_days": 17,
       "last_human_activity_days": null,
       "assignee_display": "rosebyte",
       "urgency_score": 0.0,
@@ -22465,7 +22586,7 @@
       "has_blocking_label": false,
       "has_untriaged_label": false,
       "age_days": 626,
-      "last_human_activity_days": 451,
+      "last_human_activity_days": 452,
       "assignee_display": "pavelsavara",
       "urgency_score": 0.0,
       "urgency_breakdown": {
@@ -22585,8 +22706,8 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1694227",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 38,
-      "last_human_activity_days": 38,
+      "age_days": 39,
+      "last_human_activity_days": 39,
       "assignee_display": "",
       "urgency_score": 1.0,
       "urgency_breakdown": {
@@ -22829,7 +22950,7 @@
       "has_blocking_label": false,
       "has_untriaged_label": true,
       "age_days": 108,
-      "last_human_activity_days": 107,
+      "last_human_activity_days": 108,
       "assignee_display": "",
       "urgency_score": 1.0,
       "urgency_breakdown": {
@@ -22949,7 +23070,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1681617",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 46,
+      "age_days": 47,
       "last_human_activity_days": 37,
       "assignee_display": "",
       "urgency_score": 1.0,
@@ -23313,7 +23434,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1717294",
       "has_blocking_label": false,
       "has_untriaged_label": false,
-      "age_days": 21,
+      "age_days": 22,
       "last_human_activity_days": 17,
       "assignee_display": "radekdoulik",
       "urgency_score": 0.0,
@@ -23433,7 +23554,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=1693636",
       "has_blocking_label": true,
       "has_untriaged_label": false,
-      "age_days": 39,
+      "age_days": 40,
       "last_human_activity_days": 38,
       "assignee_display": "",
       "urgency_score": 2.5,
@@ -23674,7 +23795,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1726575",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 17,
+      "age_days": 18,
       "last_human_activity_days": null,
       "assignee_display": "",
       "urgency_score": 1.0,
@@ -24036,7 +24157,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=635426",
       "has_blocking_label": true,
       "has_untriaged_label": false,
-      "age_days": 997,
+      "age_days": 998,
       "last_human_activity_days": 290,
       "assignee_display": "kotlarmilos",
       "urgency_score": 1.5,
@@ -24399,8 +24520,8 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1689546",
       "has_blocking_label": false,
       "has_untriaged_label": false,
-      "age_days": 42,
-      "last_human_activity_days": 42,
+      "age_days": 43,
+      "last_human_activity_days": 43,
       "assignee_display": "",
       "urgency_score": 1.0,
       "urgency_breakdown": {
@@ -24519,8 +24640,8 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=1688337",
       "has_blocking_label": true,
       "has_untriaged_label": false,
-      "age_days": 43,
-      "last_human_activity_days": 43,
+      "age_days": 44,
+      "last_human_activity_days": 44,
       "assignee_display": "",
       "urgency_score": 2.5,
       "urgency_breakdown": {
@@ -25005,7 +25126,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=1621764",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 90,
+      "age_days": 91,
       "last_human_activity_days": 60,
       "assignee_display": "",
       "urgency_score": 1.0,
@@ -25125,7 +25246,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1685035",
       "has_blocking_label": false,
       "has_untriaged_label": false,
-      "age_days": 44,
+      "age_days": 45,
       "last_human_activity_days": 44,
       "assignee_display": "",
       "urgency_score": 1.0,
@@ -25976,7 +26097,7 @@
       "has_blocking_label": false,
       "has_untriaged_label": false,
       "age_days": 1573,
-      "last_human_activity_days": 629,
+      "last_human_activity_days": 630,
       "assignee_display": "",
       "urgency_score": 1.0,
       "urgency_breakdown": {
@@ -26097,8 +26218,8 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1090193",
       "has_blocking_label": false,
       "has_untriaged_label": false,
-      "age_days": 540,
-      "last_human_activity_days": 13,
+      "age_days": 541,
+      "last_human_activity_days": 14,
       "assignee_display": "lewing",
       "urgency_score": 0.0,
       "urgency_breakdown": {
@@ -26161,7 +26282,7 @@
           "contribution": 1.0
         }
       },
-      "neglect_score": 1.12,
+      "neglect_score": 1.5,
       "neglect_breakdown": {
         "hits_no_assignee": {
           "value": 0.0,
@@ -26179,9 +26300,9 @@
           "contribution": 0.0
         },
         "days_since_human_comment": {
-          "value": 0.75,
+          "value": 1.0,
           "weight": 1.5,
-          "contribution": 1.125
+          "contribution": 1.5
         },
         "no_area_label": {
           "value": 0.0,
@@ -26700,7 +26821,7 @@
       "has_blocking_label": false,
       "has_untriaged_label": true,
       "age_days": 66,
-      "last_human_activity_days": 45,
+      "last_human_activity_days": 46,
       "assignee_display": "",
       "urgency_score": 1.0,
       "urgency_breakdown": {
@@ -27543,8 +27664,8 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1672381",
       "has_blocking_label": false,
       "has_untriaged_label": false,
-      "age_days": 51,
-      "last_human_activity_days": 51,
+      "age_days": 52,
+      "last_human_activity_days": 52,
       "assignee_display": "",
       "urgency_score": 1.0,
       "urgency_breakdown": {
@@ -27664,7 +27785,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1669845",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 53,
+      "age_days": 54,
       "last_human_activity_days": 22,
       "assignee_display": "",
       "urgency_score": 1.0,
@@ -28249,7 +28370,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1658777",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 59,
+      "age_days": 60,
       "last_human_activity_days": null,
       "assignee_display": "",
       "urgency_score": 1.0,
@@ -28285,7 +28406,7 @@
           "contribution": 1.0
         }
       },
-      "staleness_score": 9.12,
+      "staleness_score": 9.5,
       "staleness_breakdown": {
         "hits_24h_zero": {
           "value": 1.0,
@@ -28303,9 +28424,9 @@
           "contribution": 1.5
         },
         "issue_age": {
-          "value": 0.75,
+          "value": 1.0,
           "weight": 1.5,
-          "contribution": 1.125
+          "contribution": 1.5
         },
         "monthly_count_low": {
           "value": 1.0,
@@ -28370,7 +28491,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1658527",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 60,
+      "age_days": 61,
       "last_human_activity_days": null,
       "assignee_display": "",
       "urgency_score": 1.0,
@@ -28491,7 +28612,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1658127",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 60,
+      "age_days": 61,
       "last_human_activity_days": 39,
       "assignee_display": "",
       "urgency_score": 1.0,
@@ -28612,8 +28733,8 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1657668",
       "has_blocking_label": true,
       "has_untriaged_label": true,
-      "age_days": 61,
-      "last_human_activity_days": 61,
+      "age_days": 62,
+      "last_human_activity_days": 62,
       "assignee_display": "",
       "urgency_score": 2.5,
       "urgency_breakdown": {
@@ -28857,7 +28978,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1650408",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 65,
+      "age_days": 66,
       "last_human_activity_days": 43,
       "assignee_display": "",
       "urgency_score": 1.0,
@@ -29219,8 +29340,8 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1642468",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 72,
-      "last_human_activity_days": 72,
+      "age_days": 73,
+      "last_human_activity_days": 73,
       "assignee_display": "",
       "urgency_score": 1.0,
       "urgency_breakdown": {
@@ -29341,7 +29462,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=1642409",
       "has_blocking_label": true,
       "has_untriaged_label": false,
-      "age_days": 72,
+      "age_days": 73,
       "last_human_activity_days": 72,
       "assignee_display": "",
       "urgency_score": 2.5,
@@ -29464,7 +29585,7 @@
       "has_blocking_label": false,
       "has_untriaged_label": false,
       "age_days": 100,
-      "last_human_activity_days": 72,
+      "last_human_activity_days": 73,
       "assignee_display": "",
       "urgency_score": 1.0,
       "urgency_breakdown": {
@@ -29584,7 +29705,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1639291",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 74,
+      "age_days": 75,
       "last_human_activity_days": null,
       "assignee_display": "",
       "urgency_score": 1.0,
@@ -29705,7 +29826,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1637931",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 74,
+      "age_days": 75,
       "last_human_activity_days": null,
       "assignee_display": "",
       "urgency_score": 1.0,
@@ -29826,8 +29947,8 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1631657",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 79,
-      "last_human_activity_days": 79,
+      "age_days": 80,
+      "last_human_activity_days": 80,
       "assignee_display": "",
       "urgency_score": 1.0,
       "urgency_breakdown": {
@@ -29947,8 +30068,8 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1631657",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 79,
-      "last_human_activity_days": 79,
+      "age_days": 80,
+      "last_human_activity_days": 80,
       "assignee_display": "",
       "urgency_score": 1.0,
       "urgency_breakdown": {
@@ -30070,8 +30191,8 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1631322",
       "has_blocking_label": false,
       "has_untriaged_label": false,
-      "age_days": 80,
-      "last_human_activity_days": 78,
+      "age_days": 81,
+      "last_human_activity_days": 79,
       "assignee_display": "Ruihan-Yin",
       "urgency_score": 0.0,
       "urgency_breakdown": {
@@ -30312,8 +30433,8 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1630668",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 81,
-      "last_human_activity_days": 81,
+      "age_days": 82,
+      "last_human_activity_days": 82,
       "assignee_display": "",
       "urgency_score": 1.0,
       "urgency_breakdown": {
@@ -30433,7 +30554,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1625790",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 85,
+      "age_days": 86,
       "last_human_activity_days": null,
       "assignee_display": "",
       "urgency_score": 1.0,
@@ -30678,7 +30799,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=1621829",
       "has_blocking_label": true,
       "has_untriaged_label": true,
-      "age_days": 90,
+      "age_days": 91,
       "last_human_activity_days": 79,
       "assignee_display": "agocke, Copilot",
       "urgency_score": 1.5,
@@ -30918,7 +31039,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1617584",
       "has_blocking_label": false,
       "has_untriaged_label": false,
-      "age_days": 92,
+      "age_days": 93,
       "last_human_activity_days": 23,
       "assignee_display": "",
       "urgency_score": 1.0,
@@ -31038,7 +31159,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=1616817",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 93,
+      "age_days": 94,
       "last_human_activity_days": 60,
       "assignee_display": "",
       "urgency_score": 1.0,
@@ -31402,7 +31523,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=1613037",
       "has_blocking_label": true,
       "has_untriaged_label": false,
-      "age_days": 97,
+      "age_days": 98,
       "last_human_activity_days": 24,
       "assignee_display": "AndyAyersMS",
       "urgency_score": 1.5,
@@ -31644,7 +31765,7 @@
       "has_blocking_label": false,
       "has_untriaged_label": true,
       "age_days": 100,
-      "last_human_activity_days": 58,
+      "last_human_activity_days": 59,
       "assignee_display": "",
       "urgency_score": 1.0,
       "urgency_breakdown": {
@@ -31977,7 +32098,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1597898",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 107,
+      "age_days": 108,
       "last_human_activity_days": null,
       "assignee_display": "",
       "urgency_score": 1.0,
@@ -32097,7 +32218,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=1598063",
       "has_blocking_label": false,
       "has_untriaged_label": true,
-      "age_days": 107,
+      "age_days": 108,
       "last_human_activity_days": 81,
       "assignee_display": "",
       "urgency_score": 1.0,
@@ -32701,7 +32822,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=1582146",
       "has_blocking_label": false,
       "has_untriaged_label": false,
-      "age_days": 119,
+      "age_days": 120,
       "last_human_activity_days": 66,
       "assignee_display": "davidwrighton",
       "urgency_score": 0.0,
@@ -33061,7 +33182,7 @@
       "has_blocking_label": true,
       "has_untriaged_label": false,
       "age_days": 122,
-      "last_human_activity_days": 118,
+      "last_human_activity_days": 119,
       "assignee_display": "",
       "urgency_score": 2.5,
       "urgency_breakdown": {
@@ -33906,7 +34027,7 @@
       "has_blocking_label": true,
       "has_untriaged_label": false,
       "age_days": 164,
-      "last_human_activity_days": 57,
+      "last_human_activity_days": 58,
       "assignee_display": "",
       "urgency_score": 2.5,
       "urgency_breakdown": {
@@ -34026,8 +34147,8 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=1514774",
       "has_blocking_label": false,
       "has_untriaged_label": false,
-      "age_days": 164,
-      "last_human_activity_days": 28,
+      "age_days": 165,
+      "last_human_activity_days": 29,
       "assignee_display": "",
       "urgency_score": 1.0,
       "urgency_breakdown": {
@@ -34121,7 +34242,7 @@
       "has_blocking_label": false,
       "has_untriaged_label": false,
       "age_days": 170,
-      "last_human_activity_days": 141,
+      "last_human_activity_days": 142,
       "assignee_display": "",
       "urgency_score": 1.0,
       "urgency_breakdown": {
@@ -34241,7 +34362,7 @@
       "has_blocking_label": true,
       "has_untriaged_label": false,
       "age_days": 171,
-      "last_human_activity_days": 57,
+      "last_human_activity_days": 58,
       "assignee_display": "",
       "urgency_score": 2.5,
       "urgency_breakdown": {
@@ -34483,7 +34604,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=1487780",
       "has_blocking_label": true,
       "has_untriaged_label": false,
-      "age_days": 180,
+      "age_days": 181,
       "last_human_activity_days": 157,
       "assignee_display": "",
       "urgency_score": 2.5,
@@ -34844,7 +34965,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=1474245",
       "has_blocking_label": false,
       "has_untriaged_label": false,
-      "age_days": 193,
+      "age_days": 194,
       "last_human_activity_days": 193,
       "assignee_display": "",
       "urgency_score": 1.0,
@@ -36101,7 +36222,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1411843",
       "has_blocking_label": false,
       "has_untriaged_label": false,
-      "age_days": 238,
+      "age_days": 239,
       "last_human_activity_days": 136,
       "assignee_display": "mdh1418",
       "urgency_score": 0.0,
@@ -36800,7 +36921,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1389193",
       "has_blocking_label": false,
       "has_untriaged_label": false,
-      "age_days": 254,
+      "age_days": 255,
       "last_human_activity_days": 198,
       "assignee_display": "",
       "urgency_score": 1.0,
@@ -37284,7 +37405,7 @@
       "has_blocking_label": false,
       "has_untriaged_label": false,
       "age_days": 266,
-      "last_human_activity_days": 261,
+      "last_human_activity_days": 262,
       "assignee_display": "",
       "urgency_score": 1.0,
       "urgency_breakdown": {
@@ -37641,7 +37762,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1349565",
       "has_blocking_label": false,
       "has_untriaged_label": false,
-      "age_days": 282,
+      "age_days": 283,
       "last_human_activity_days": 102,
       "assignee_display": "",
       "urgency_score": 1.0,
@@ -38009,7 +38130,7 @@
       "has_blocking_label": false,
       "has_untriaged_label": false,
       "age_days": 297,
-      "last_human_activity_days": 198,
+      "last_human_activity_days": 199,
       "assignee_display": "kotlarmilos",
       "urgency_score": 0.0,
       "urgency_breakdown": {
@@ -38823,7 +38944,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1173493",
       "has_blocking_label": false,
       "has_untriaged_label": false,
-      "age_days": 441,
+      "age_days": 442,
       "last_human_activity_days": 170,
       "assignee_display": "",
       "urgency_score": 1.0,
@@ -39880,7 +40001,7 @@
       "has_blocking_label": false,
       "has_untriaged_label": false,
       "age_days": 508,
-      "last_human_activity_days": 278,
+      "last_human_activity_days": 279,
       "assignee_display": "",
       "urgency_score": 1.0,
       "urgency_breakdown": {
@@ -39976,7 +40097,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=1101363",
       "has_blocking_label": false,
       "has_untriaged_label": false,
-      "age_days": 528,
+      "age_days": 529,
       "last_human_activity_days": 240,
       "assignee_display": "matouskozak",
       "urgency_score": 0.0,
@@ -40385,7 +40506,7 @@
       "has_blocking_label": false,
       "has_untriaged_label": false,
       "age_days": 539,
-      "last_human_activity_days": 444,
+      "last_human_activity_days": 445,
       "assignee_display": "",
       "urgency_score": 1.0,
       "urgency_breakdown": {
@@ -40505,7 +40626,7 @@
       "has_blocking_label": false,
       "has_untriaged_label": false,
       "age_days": 574,
-      "last_human_activity_days": 90,
+      "last_human_activity_days": 91,
       "assignee_display": "",
       "urgency_score": 1.0,
       "urgency_breakdown": {
@@ -40966,8 +41087,8 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=1017103",
       "has_blocking_label": false,
       "has_untriaged_label": false,
-      "age_days": 1285,
-      "last_human_activity_days": 283,
+      "age_days": 1286,
+      "last_human_activity_days": 284,
       "assignee_display": "",
       "urgency_score": 1.0,
       "urgency_breakdown": {
@@ -41456,7 +41577,7 @@
       "has_blocking_label": false,
       "has_untriaged_label": false,
       "age_days": 689,
-      "last_human_activity_days": 85,
+      "last_human_activity_days": 86,
       "assignee_display": "",
       "urgency_score": 1.0,
       "urgency_breakdown": {
@@ -42282,7 +42403,7 @@
       "has_blocking_label": false,
       "has_untriaged_label": false,
       "age_days": 836,
-      "last_human_activity_days": 695,
+      "last_human_activity_days": 696,
       "assignee_display": "",
       "urgency_score": 1.0,
       "urgency_breakdown": {
@@ -43323,8 +43444,8 @@
       "build_link": "https://dev.azure.com/dnceng-public/cbb18261-c48f-4abb-8651-8cdcb5474649/_build/results?buildId=733224",
       "has_blocking_label": false,
       "has_untriaged_label": false,
-      "age_days": 906,
-      "last_human_activity_days": 57,
+      "age_days": 907,
+      "last_human_activity_days": 58,
       "assignee_display": "",
       "urgency_score": 1.0,
       "urgency_breakdown": {
@@ -43687,7 +43808,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=762078",
       "has_blocking_label": false,
       "has_untriaged_label": false,
-      "age_days": 913,
+      "age_days": 914,
       "last_human_activity_days": 480,
       "assignee_display": "pavelsavara",
       "urgency_score": 0.0,
@@ -44367,8 +44488,8 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=522551",
       "has_blocking_label": false,
       "has_untriaged_label": false,
-      "age_days": 1085,
-      "last_human_activity_days": 1050,
+      "age_days": 1086,
+      "last_human_activity_days": 1051,
       "assignee_display": "",
       "urgency_score": 1.0,
       "urgency_breakdown": {
@@ -44488,7 +44609,7 @@
       "build_link": "https://dev.azure.com/dnceng-public/public/_build/results?buildId=478676",
       "has_blocking_label": false,
       "has_untriaged_label": false,
-      "age_days": 1135,
+      "age_days": 1136,
       "last_human_activity_days": 129,
       "assignee_display": "",
       "urgency_score": 1.0,
